@@ -1,13 +1,13 @@
-# General resources
+## General resources
 
 * Getting started
 * Contribute
 
-# How to build
+## How to build
 
-# How to deploy
+## How to deploy
 
-# Developer documentation
+## Developer documentation
 
 * Concept
 * Architecture
