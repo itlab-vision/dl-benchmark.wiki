@@ -1,28 +1,34 @@
-# Deep Learning Inference Benchmark Wiki
+Deep Learning Inference Benchmark Wiki
+===========
 
-## General resources
+General resources
+-----------------
 
-* [Getting started](GettingStarted)
-* Official site ([RU](https://hpc-education.unn.ru/dli-ru), [ENG](https://hpc-education.unn.ru/dli))
+- [Getting started](GettingStarted)
+- Official site ([RU](https://hpc-education.unn.ru/dli-ru), [ENG](https://hpc-education.unn.ru/dli))
 
-## How to build
+How to build
+-----------------
 
-* Linux Systems
+- Linux Systems
 
-## How to deploy
+How to deploy
+-----------------
 
-* Manual
+- Manual
 
-## Developer documentation
+Developer documentation
+-----------------
 
-* [Concept](Concept)
-* [Architecture](Architecture)
-* Contribution guide
-* Coding style guide
-* Papers
-* New feature ideas
+- [Concept](Concept)
+- [Architecture](Architecture)
+- Contribution guide
+- Coding style guide
+- Papers
+- New feature ideas
 
-## Benchmarking results
+Benchmarking results
+-----------------
 
-* Performance
-* Accuracy
+- Performance
+- Accuracy
