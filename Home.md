@@ -10,25 +10,32 @@ General resources
 How to build
 -----------------
 
-- Linux Systems
+- [Linux Systems](BuildingForLinux)
 
 How to deploy
 -----------------
 
-- Manual
+- [Manual](Manual)
 
 Developer documentation
 -----------------
 
 - [Concept](Concept)
 - [Architecture](Architecture)
-- Contribution guide
-- Coding style guide
-- Papers
-- New feature ideas
+- [Contribution guide](ContributionGuide)
+- [Coding style guide](CodingStyleGuide)
+- [Papers](Papers)
+- [New feature ideas](NewFeatureIdeas)
 
 Benchmarking results
 -----------------
 
-- Performance
-- Accuracy
+Metrics:
+
+- [Performance metrics](PerformanceMetrics)
+- [Accuracy metrics](AccuracyMetrics)
+
+Results:
+
+- [Performance](Performance)
+- [Accuracy](Accuracy)
