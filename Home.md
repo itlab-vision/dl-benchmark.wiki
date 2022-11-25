@@ -2,7 +2,7 @@
 
 ## General resources
 
-* Getting started
+* [Getting started](GettingStarted)
 * Official site ([RU](https://hpc-education.unn.ru/dli-ru), [ENG](https://hpc-education.unn.ru/dli))
 
 ## How to build
@@ -15,8 +15,8 @@
 
 ## Developer documentation
 
-* Concept
-* Architecture
+* [Concept](Concept)
+* [Architecture](Architecture)
 * Contribution guide
 * Coding style guide
 * Papers
