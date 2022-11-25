@@ -1,9 +1,9 @@
 Goals and tasks
 -----------------
 
-*The goal* of the project is to develop a software for measuring the performance of a wide range of deep learning models inferring on various popular frameworks and various hardware, as well as regularly publishing the obtained data.
+**The goal** of the project is to develop a software for measuring the performance of a wide range of deep learning models inferring on various popular frameworks and various hardware, as well as regularly publishing the obtained data.
 
-*Tasks:*
+**Tasks**
 
 1. To develop the software architecture that allows you to extend a set of supported frameworks and hardware platforms.
 1. To implement the software. Inference implementation is based on the OpenVINO toolkit or another inference frameworks.
