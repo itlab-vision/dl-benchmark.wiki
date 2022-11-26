@@ -30,6 +30,15 @@ Developer documentation
 Benchmarking results
 -----------------
 
+Datasets:
+
+- Image classification: [ImageNet][ImageNet]
+- Object detection: [MS COCO][MSCOCO], [PASCAL VOC][PASCALVOC]
+- Semantic segmentation: [MS COCO][MSCOCO], [PASCAL VOC][PASCALVOC]
+- Semantic segmentation of on-road scenes: [Cityscapes][Cityscapes]
+- Face detection: [LFW][LFW], [VGGFace2][VGGFace2], [Wider Face][WiderFace]
+- Other tasks: public images from the Internet
+
 Metrics:
 
 - [Performance metrics](PerformanceMetrics)
@@ -39,3 +48,13 @@ Results:
 
 - [Performance](Performance)
 - [Accuracy](Accuracy)
+
+
+<!-- LINKS -->
+[ImageNet]: https://www.image-net.org
+[MSCOCO]: http://cocodataset.org/#home
+[PASCALVOC]: http://host.robots.ox.ac.uk/pascal/VOC
+[Cityscapes]: https://www.cityscapes-dataset.com
+[LFW]: http://vis-www.cs.umass.edu/lfw/index.html
+[VGGFace2]: http://www.robots.ox.ac.uk/~vgg/data/vgg_face2
+[WiderFace]: http://shuoyang1213.me/WIDERFACE
