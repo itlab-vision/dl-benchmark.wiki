@@ -1,4 +1,4 @@
-Measurements
+Performance metrics
 -----------------
 The software is verified using the Inference Engine component of the Intel Distribution of OpenVINO Toolkit and several other frameworks.
 
