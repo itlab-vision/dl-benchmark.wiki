@@ -23,10 +23,7 @@ For throughput mode there is a possibility to execute requests in parallel using
 
 Due to the fact that the OpenVINO toolkit provides two inference modes, performance measurements are taken for each mode. Evaluating inference performance for the latency mode, requests are executed sequentially. The next request is infered after the completion of the previous one. For each request, its duration time is measured. The standard deviation is calculated on the set of obtained durations and the ones that goes beyond three standard deviations relative to the mean inference time are discarded. The final set of times is used to calculate the performance metrics for the latency mode.
 
-1. <code>**Latency**[^1] is a median of execution times.
-
-[^1]: From some version of the software, these indicators are not published on the project web-page, since the FPS idicator is more representative, and some indicators can be calculated based on the FPS.
-</code>
+1. **Latency**[^1] is a median of execution times.
 1. **Average time of a single pass**[^1] is the ratio of the total execution time of all iterations to the number of iterations.
 1. **FPS** is the ratio of the batch size to the latency.
 
@@ -37,3 +34,5 @@ For the throughput mode, performance metrics are provided below.
 
 Along with the OpenVINO toolkit, DLI supports inference using Intel Optimization for Caffe and Intel Optimization for TensorFlow. Intel Optimization for Caffe and Intel Optimization for TensorFlow work in only one mode, similar to the latency mode of the OpenVINO toolkit. Therefore, the corresponding performance metrics are valid for these frameworks.
 
+
+[^1]: From some version of the software, these indicators are not published on the project web-page, since the FPS idicator is more representative, and some indicators can be calculated based on the FPS.
