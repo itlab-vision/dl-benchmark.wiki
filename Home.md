@@ -39,6 +39,9 @@ Datasets:
 - Face detection: [LFW][LFW], [VGGFace2][VGGFace2], [Wider Face][WiderFace]
 - Other tasks: public images from the Internet
 
+Parameters:
+- [List of parameters](Parameters)
+
 Metrics:
 
 - [Performance metrics](PerformanceMetrics)
