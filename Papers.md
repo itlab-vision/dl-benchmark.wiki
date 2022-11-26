@@ -18,7 +18,7 @@ Novgorod State University Publishing House, 2021. – 423 p.
 
 Habr papers
 -----------------
-1. [Deep Learning Inference Benchmark - измеряем скорость работы моделей глубокого обучения](/publications/RSDHabr)
+1. [Deep Learning Inference Benchmark - измеряем скорость работы моделей глубокого обучения](RSDHabr)
 
 <!-- LINKS -->
 [mmst-2021]: https://hpc-education.unn.ru/files/conference_hpc/2021/MMST2021_Proceedings.pdf
