@@ -6,6 +6,7 @@ The OpenVINO toolkit provides two inference modes.
 
 1. **Latency mode**. This mode involves creating and executing a single request to infer the model on the selected device. The next inference request is created after completing of the previous one. During performance analysis, the number of requests is determined by the iterations number of the test loop. Latency mode minimizes inference time of the single request.
 1. **Throughtput mode**. It involves creating a set of requests to infer the neural network on the selected device. The order of requests completion is an arbitrary one. The number of requests sets is determined by the number of iterations of the test loop. Throughput mode minimizes inference time of the overal requests set.
+
 Inference Engine provides two programming interfaces.
 
 1. **Sync API** is used to implement latency mode.
