@@ -3,7 +3,7 @@ Parameters
 
 List of available parameters:
 
-- ** <precision> ** is a floating-point format (FP16, FP32, INT8);
+- **\<precision\>** is a floating-point format (FP16, FP32, INT8);
 - **<dataset>** is a test dataset;
 - **<batch_size>** is a batch size (number of images) for the network single pass;
 - **<mode>** is an inference mode (sync or latency mode, async or throughput mode for old and new versions of the OpenVINO toolkit respectively);
