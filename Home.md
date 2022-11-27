@@ -35,6 +35,7 @@ Datasets:
 - Image classification: [ImageNet][ImageNet]
 - Object detection: [MS COCO][MSCOCO], [PASCAL VOC][PASCALVOC]
 - Semantic segmentation: [MS COCO][MSCOCO], [PASCAL VOC][PASCALVOC]
+- Instance segmentation: [MS COCO][MSCOCO]
 - Semantic segmentation of on-road scenes: [Cityscapes][Cityscapes]
 - Face detection: [LFW][LFW], [VGGFace2][VGGFace2], [Wider Face][WiderFace]
 - Other tasks: public images from the Internet
