@@ -8,7 +8,7 @@ Accuracy metrics
 |**Object detection**|[PASCAL VOC 2012][PASCALVOC]|Mean Average Precision (mAP)|\
 |                    |[MS COCO][MSCOCO]           |COCO Precision|
 |**Semantic segmentation**|[PASCAL VOC 2012][PASCALVOC]|Mean Intersection over Union (mIoU)|
-|**Instance segmentation**|[MS COCO[[MSCOCO]|COCO Origin Precision|\
+|**Instance segmentation**|[MS COCO][MSCOCO]|COCO Origin Precision|\
 |                         |                 |COCO Origin Segmentation Precision|
 
 
