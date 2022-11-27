@@ -40,7 +40,14 @@ Datasets:
 - Face detection: [LFW][LFW], [VGGFace2][VGGFace2], [Wider Face][WiderFace]
 - Other tasks: public images from the Internet
 
+Available models for supported frameworks:
+
+- Validated models inferring by Intel Distribution of OpenVINO toolkit ([public models][openvino-public-models], [Intel models][openvino-intel-models])
+- [Validated models][caffe-models] inferring by Intel Optimization for Caffe
+- [Validated models][tensorflow-models] inferring by Intel Optimization for TensorFlow
+
 Parameters:
+
 - [List of parameters](Parameters)
 
 Metrics:
@@ -62,3 +69,7 @@ Results:
 [LFW]: http://vis-www.cs.umass.edu/lfw/index.html
 [VGGFace2]: http://www.robots.ox.ac.uk/~vgg/data/vgg_face2
 [WiderFace]: http://shuoyang1213.me/WIDERFACE
+[openvino-public-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results.md
+[openvino-intel-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_intel_models.md
+[caffe-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_caffe.md
+[tensorflow-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tensorflow.md
