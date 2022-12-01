@@ -8,8 +8,10 @@ This guide provides you with the information that will help you to start using t
 1. Run sample application.
 1. [Contribute to the Deep Learning Inference Benchmark][CONTRIBUTE].
 
+You can also find [benchmarking results and accuracy for well-known models on the available hardware][RESULTS].
 
 <!-- LINKS -->
 [BUILD]: https://github.com/itlab-vision/dl-benchmark/wiki#how-to-build
 [DEPLOY]: https://github.com/itlab-vision/dl-benchmark/wiki#how-to-deploy
 [CONTRIBUTE]: https://github.com/itlab-vision/dl-benchmark/wiki#developer-documentation
+[RESULTS]: https://github.com/itlab-vision/dl-benchmark/wiki#benchmarking-results
