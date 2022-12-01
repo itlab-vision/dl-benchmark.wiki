@@ -1,0 +1,15 @@
+Get Started with Deep Learning Inference Benchmark
+-----------------
+
+This guide provides you with the information that will help you to start using the Deep Learning Inference Benchmark. With this guide, you will learn how to:
+
+1. [Build the Deep Learning Inference Benchmark][BUILD].
+1. [Configure and deploy the Deep Learning Inference Benchmark][DEPLOY].
+1. Run sample application.
+1. [Contribute to the Deep Learning Inference Benchmark][CONTRIBUTE].
+
+
+<!-- LINKS -->
+[BUILD]: https://github.com/itlab-vision/dl-benchmark/wiki#how-to-build
+[DEPLOY]: https://github.com/itlab-vision/dl-benchmark/wiki#how-to-deploy
+[CONTRIBUTE]: https://github.com/itlab-vision/dl-benchmark/wiki#developer-documentation
