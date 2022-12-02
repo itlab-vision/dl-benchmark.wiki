@@ -26,7 +26,9 @@ To prepare models and data for benchmarking, please, follow instructions.
    ```
 
 **Intel® Optimization for Caffe**
+
 [TBD]
 
 **Intel® Optimization for TensorFlow**
+
 [TBD]
