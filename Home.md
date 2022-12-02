@@ -12,10 +12,13 @@ How to build
 
 - [Linux Systems](BuildingForLinux)
 
-How to deploy
+How to deploy and run
 -----------------
 
-- [Manual](Manual)
+- [Model preparing](ModelPreparing)
+- []()
+- []()
+- [Detailed manual](Manual)
 
 Developer documentation
 -----------------
