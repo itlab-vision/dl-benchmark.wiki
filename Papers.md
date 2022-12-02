@@ -18,8 +18,10 @@ Novgorod State University Publishing House, 2021. – 423 p.
 
 Habr papers
 -----------------
-1. [Deep Learning Inference Benchmark - измеряем скорость работы моделей глубокого обучения](RSDHabr) (In Russian)
+1. [Deep Learning Inference Benchmark - измеряем скорость работы моделей глубокого обучения](RSDHabr) (In Russian).
+1. [DLI Benchmark — инструмент для измерения скорости работы моделей глубокого обучения](MMST2021-Habr) (In Russian).
 
 <!-- LINKS -->
 [mmst-2021]: https://hpc-education.unn.ru/files/conference_hpc/2021/MMST2021_Proceedings.pdf
+[MMST2021-Habr]: https://habr.com/ru/post/691276
 
