@@ -43,11 +43,11 @@ Datasets:
 - Face detection: [LFW][LFW], [VGGFace2][VGGFace2], [Wider Face][WiderFace]
 - Other tasks: public images from the Internet
 
-Available models for supported frameworks:
+Checked models for supported frameworks:
 
-- Validated models inferring by Intel Distribution of OpenVINO toolkit ([public models][openvino-public-models], [Intel models][openvino-intel-models])
-- [Validated models][caffe-models] inferring by Intel Optimization for Caffe
-- [Validated models][tensorflow-models] inferring by Intel Optimization for TensorFlow
+- Checked models inferring by Intel Distribution of OpenVINO toolkit ([public models][openvino-public-models], [Intel models][openvino-intel-models])
+- [Checked models][caffe-models] inferring by Intel Optimization for Caffe
+- [Checked models][tensorflow-models] inferring by Intel Optimization for TensorFlow
 
 Parameters:
 
