@@ -7,18 +7,18 @@ This manual is for Ubuntu 20.04, for other OS it may be different.
 1. Install Python tools (Python 3.8 is already installed
 by default in Ubuntu 20.04).
 
-```bash
-sudo apt install python3-pip python3-venv python3-tk
-```
+   ```bash
+   sudo apt install python3-pip python3-venv python3-tk
+   ```
 
 1. Create and activate virtual environment.
 
-```bash
-cd ~/
-python3 -m venv dl-benchmark-env
-source ~/dl-benchmark-env/bin/activate
-python3 -m pip install --upgrade pip
-```
+   ```bash
+   cd ~/
+   python3 -m venv dl-benchmark-env
+   source ~/dl-benchmark-env/bin/activate
+   python3 -m pip install --upgrade pip
+   ```
 
 1. DLI supports several inference frameworks:
 
@@ -28,36 +28,36 @@ python3 -m pip install --upgrade pip
 
    If you would like to infer deep models using the [Intel® Distribution of OpenVINO™ Toolkit][openvino-toolkit] (Python API), please, install `openvino-dev` package using `pip`.
 
-```bash
-pip install openvino-dev[caffe,mxnet,onnx,pytorch,tensorflow]==2022.1.0
-```
+   ```bash
+   pip install openvino-dev[caffe,mxnet,onnx,pytorch,tensorflow]==2022.1.0
+   ```
 
    **Note:** there is no way to install `tensorflow` and `tensorflow2` packages to the single virtual environment, so to convert `tensorflow2` models, please, create another virtual environment and install `openvino-dev` package with the support of `tensorflow2`:
 
-```bash
-pip install openvino-dev[tensorflow2]==2022.1.0`
-```
+   ```bash
+   pip install openvino-dev[tensorflow2]==2022.1.0`
+   ```
 
    If you would like to infer deep models using the [Intel® Distribution of OpenVINO™ Toolkit][openvino-toolkit] (C++ API), please, [install the OpenVINO toolkit from sources][openvino-buildingforlinux] and use `benchmark_app` to gather inference performance metrics.
 
    If you prefer [Intel® Optimization for Caffe][intel-caffe] to infer deep neural networks, please, install [Miniconda][miniconda] or [Anaconda][anaconda] and corresponding package `intel caffe`.
 
-```bash
-conda install -c intel caffe
-```
+   ```bash
+   conda install -c intel caffe
+   ```
 
    If you would like to infer deep models using the [Intel® Optimization for TensorFlow][intel-tensorflow], please, install package `intel-tensorflow` usin `pip`.
 
-```bash
-pip install intel-tensorflow
-```
+   ```bash
+   pip install intel-tensorflow
+   ```
 
 1. Clone repository.
 
-```bash
-sudo apt install git
-git clone https://github.com/itlab-vision/dl-benchmark.git
-```
+   ```bash
+   sudo apt install git
+   git clone https://github.com/itlab-vision/dl-benchmark.git
+   ```
 
 1. Install requirements.
 
