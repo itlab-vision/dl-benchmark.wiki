@@ -16,9 +16,9 @@ How to deploy and run
 -----------------
 
 - [Model preparing](ModelPreparing)
-- []()
-- []()
-- [Detailed manual](Manual)
+- [Quick deployment guide](QuickDeploymentGuide)
+- [Quick startup guide](QuickStartupGuide)
+- [Step-by-step manual (from deployment to inference performance and deep model accuracy)](Manual)
 
 Developer documentation
 -----------------
