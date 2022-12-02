@@ -46,7 +46,7 @@ by default in Ubuntu 20.04).
    conda install -c intel caffe
    ```
 
-   If you would like to infer deep models using the [Intel® Optimization for TensorFlow][intel-tensorflow], please, install package `intel-tensorflow` usin `pip`.
+   If you would like to infer deep models using the [Intel® Optimization for TensorFlow][intel-tensorflow], please, install package `intel-tensorflow` using `pip`.
 
    ```bash
    pip install intel-tensorflow
