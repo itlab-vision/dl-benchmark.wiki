@@ -1,4 +1,4 @@
-Sample application
+Tests
 -----------------
 
 [TBD]
