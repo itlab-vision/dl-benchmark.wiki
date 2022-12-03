@@ -118,7 +118,7 @@ follow instructions.
       </AccuracyChecker>
     </Computer>
   </Computers>
-   ```
+  ```
 
 1. Execute the remote start script using the following command:
 
