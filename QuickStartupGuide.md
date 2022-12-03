@@ -117,8 +117,8 @@ follow instructions.
         <ResultFile>/tmp/dl-benchmark/src/remote_start/ac_result.csv</ResultFile>
       </AccuracyChecker>
     </Computer>
-  </Computers>
-  ```
+   </Computers>
+   ```
 
 1. Execute the remote start script using the following command:
 
