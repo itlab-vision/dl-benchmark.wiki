@@ -5,7 +5,7 @@ This guide provides you with the information that will help you to start using t
 
 1. [Build the Deep Learning Inference Benchmark][BUILD].
 1. [Configure and deploy the Deep Learning Inference Benchmark][DEPLOY].
-1. Run sample application.
+1. [Run sample application](Demo).
 1. [Contribute to the Deep Learning Inference Benchmark][CONTRIBUTE].
 
 You can also find [benchmarking results and accuracy for well-known models on the available hardware][RESULTS].
