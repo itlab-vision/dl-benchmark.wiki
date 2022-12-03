@@ -27,6 +27,7 @@ Developer documentation
 - [Architecture](Architecture)
 - [Contribution guide](ContributionGuide)
 - [Coding style guide](CodingStyleGuide)
+- [Tests](Tests)
 - [Papers](Papers)
 - [New feature ideas](NewFeatureIdeas)
 
