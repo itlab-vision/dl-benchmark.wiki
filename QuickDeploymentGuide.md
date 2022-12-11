@@ -79,6 +79,8 @@ To deploy DLI, please, follow instructions.
        <Password>user</Password>
        <OS>Linux</OS>
        <DownloadFolder>/tmp/docker_folder</DownloadFolder>
+       <DatasetFolder>/mnt/datasets</DatasetFolder>
+       <ModelFolder>/mnt/models</ModelFolder>
      </Computer>
    </Computers>
    ```
