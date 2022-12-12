@@ -46,9 +46,9 @@ Datasets:
 
 Checked models for supported frameworks:
 
-- Checked models inferring by Intel Distribution of OpenVINO toolkit ([public models][openvino-public-models], [Intel models][openvino-intel-models])
-- [Checked models][caffe-models] inferring by Intel Optimization for Caffe
-- [Checked models][tensorflow-models] inferring by Intel Optimization for TensorFlow
+- Checked models inferring by Intel® Distribution of OpenVINO™ toolkit ([public models][openvino-public-models], [Intel models][openvino-intel-models])
+- [Checked models][caffe-models] inferring by Intel® Optimization for Caffe
+- [Checked models][tensorflow-models] inferring by Intel® Optimization for TensorFlow
 
 Parameters:
 
