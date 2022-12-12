@@ -13,12 +13,17 @@ follow instructions.
    `src/configs/accuracy_checker_configuration_file_template.xml` and
    `src/configs/remote_configuration_file_template.xml`. Please, use 
    GUI application (`src/config_maker`).
+
 1. Copy the benchmark and the accuracy checker configuration files to
    the corresponding directory on the FTP-server.
+
 1. Execute the `src/remote_control/remote_start.py` script. Please, follow
    `src/remote_control/README.md`.
+
 1. Wait for completing the benchmark.
+
 1. Wait for completing the accuracy checker.
+
 1. Copy benchmarking and accuracy checker results from the FTP-server to the local machine
    for the further analysis.
 
@@ -26,9 +31,9 @@ follow instructions.
 
 1. Fill out the configuration file for the benchmarking script. It is required
    to describe tests to be performed, you can find the template in the
-   `src/config/benchmark_configuration_file_template.xml`.
-   Fill the configuration file and save it to the `configs/bench_config.xml`
-   on the FTP-server. Please, use the developed GUI application (config maker).
+   `src/config/benchmark_configuration_file_template.xml` file.
+   Fill the configuration file and save it to the `configs/bench_config.xml` file
+   on the FTP-server. Please, use the developed GUI application (`src/config_maker`).
 
    ```xml
    <Tests>
@@ -63,10 +68,10 @@ follow instructions.
    ```
 
 1. Fill out the configuration file for the accuracy checker script. It is required
-   to describe tests to be performed, you can find the template in the
+   to describe tests to be performed, you can find the template in
    `src/config/accuracy_checker_configuration_file_template.xml`.
-   Fill the configuration file and save it to the `configs/ac_config.xml`
-   on the FTP-server. Please, use the developed GUI application (config maker).
+   Fill the configuration file and save it to the `configs/ac_config.xml` file
+   on the FTP-server. Please, use the developed GUI application (`src/config_maker`).
 
    ```xml
    <Tests>
@@ -89,10 +94,10 @@ follow instructions.
 
 1. Fill out the configuration file for the
    remote start script, you can find the template in the
-   `src/config/remote_configuration_file_template.xml`.
+   `src/config/remote_configuration_file_template.xml` file.
    Fill it and save to the
-   `/tmp/dl-benchmark/src/remote_start/remote_config.xml`.
-   Please, use the developed GUI application (config maker).
+   `/tmp/dl-benchmark/src/remote_start/remote_config.xml` file.
+   Please, use the developed GUI application (`src/config_maker`).
 
    ```xml
    <Computers>
@@ -126,19 +131,19 @@ follow instructions.
    python3 remote_start.py \
    -c /tmp/dl-benchmark/src/remote_start/remote_config.xml \
    -s 2.2.2.2 -l admin -p admin -br bench_all_results.csv -acr ac_all_results.csv \
-   --ftp_dir table_folder
+   --ftp_dir results
    ```
 
 1. Wait for completing the benchmark and accuracy checker. After completion,
-   the `table_folder` directory will contain tables with the benchmarking combined results
+   the `results` directory will contain tables with the benchmarking combined results
    named `bench_all_results.csv` and with the accuracy checker combined results named
    `ac_all_results.csv`.
 
 1. Copy the results from the FTP-server to the local machine.
 
    ```bash
-   scp admin@2.2.2.2:/table_folder/bench_all_results.csv /tmp/
-   scp admin@2.2.2.2:/table_folder/ac_all_results.csv /tmp/
+   scp admin@2.2.2.2:/results/bench_all_results.csv /tmp/
+   scp admin@2.2.2.2:/results/ac_all_results.csv /tmp/
    ```
 
 1. Convert csv to html or xlsx using the following commands:

@@ -38,7 +38,7 @@ To deploy DLI, please, follow instructions.
    For definiteness, we will use the following names:
 
    - `docker_image_folder` is a directory for storing docker image.
-   - `benchmark_config` is a directory for storing configurationn files.
+   - `configs` is a directory for storing configurationn files.
    - `results` is a directory for storing performance results.
 
    Use these parameters to connect to the FTP-server:
