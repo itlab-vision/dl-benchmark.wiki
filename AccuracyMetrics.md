@@ -12,6 +12,19 @@ Accuracy metrics
 |                         |                 |COCO Origin Segmentation Precision|
 
 
+<table>
+  <tr>
+    <th>Task</th>
+    <th>Dataset</th>
+    <th>Accuracy</th>
+  </tr>
+  <tr>
+    <td>Image classification</td>
+    <td>ImageNet</td>
+    <td>top-1</td>
+  </tr>
+</table>
+
 <!-- LINKS -->
 [ImageNet]: https://www.image-net.org
 [MSCOCO]: http://cocodataset.org/#home
