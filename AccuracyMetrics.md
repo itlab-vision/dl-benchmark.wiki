@@ -19,9 +19,12 @@ Accuracy metrics
     <th>Accuracy</th>
   </tr>
   <tr>
-    <td>Image classification</td>
-    <td>ImageNet</td>
+    <td rowspan="2">Image classification</td>
+    <td rowspan="2">ImageNet</td>
     <td>top-1</td>
+  </tr>
+  <tr>
+    <td>top-5</td>
   </tr>
 </table>
 
