@@ -12,7 +12,7 @@ Accuracy
         <th>Comments</th>
      </tr>
      <tr>
-        <td><b>Intel® Distribution<br>of OpenVINO™ Toolkit</b></td>
+        <td><b>Intel® Distribution of OpenVINO™ Toolkit</b></td>
         <td>2021.4</td>
         <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2021.4_2022.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2021.4_2022.tar.gz">TAR.GZ</a></td>
         <td><a title="" href="https://itlab-vision.github.io/dl-benchmark/results/accuracy/OpenVINO-2021.4-public_models-20-04-2022.html">HTML</a></td>
