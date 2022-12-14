@@ -1,12 +1,23 @@
 Accuracy
 -----------------
 
-|Framework|Version|Tag|HTML|XLSX|Comments|
-|---------|-------|---|----|----|--------|
-|Intel Distribution of OpenVINO Toolkit|2021.4|-|[link][2021.4-html]|[link][2021.4-xlsx]|-|
-
-
-<!-- LINKS -->
-
-[2021.4-html]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/OpenVINO-2021.4-public_models-20-04-2022.html
-[2021.4-xlsx]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/OpenVINO-2021.4-public_models-20-04-2022.xlsx
+<table>
+  <tbody>
+     <tr>
+        <th>Framework</th>
+        <th>Version</th>
+        <th>Tag</th>
+        <th>HTML</th>
+        <th>XLSX</th>
+        <th>Comments</th>
+     </tr>
+     <tr>
+        <td><b>Intel® Distribution<br>of OpenVINO™ Toolkit</b></td>
+        <td>2021.4</td>
+        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2021.4_2022.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2021.4_2022.tar.gz">TAR.GZ</a></td>
+        <td><a title="" href="https://itlab-vision.github.io/dl-benchmark/results/accuracy/OpenVINO-2021.4-public_models-20-04-2022.html">HTML</a></td>
+        <td><a title="" href="https://itlab-vision.github.io/dl-benchmark/results/accuracy/OpenVINO-2021.4-public_models-20-04-2022.xlsx">XLSX</a></td>
+        <td align=center>&mdash;</td>
+     </tr>
+  </tbody>
+</table>
