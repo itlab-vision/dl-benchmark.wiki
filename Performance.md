@@ -17,7 +17,7 @@ Performance
         <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2021.4_2022.zip">ZIP</a>, <a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2021.4_2022.tar.gz">TAR.GZ</a></td>
         <td><a title="" href="https://itlab-vision.github.io/dl-benchmark/results/benchmarking/OpenVINO-2021.4-20-04-2022.html">LINK</a> </td>
         <td><a title="" href="https://itlab-vision.github.io/dl-benchmark/results/benchmarking/OpenVINO-2021.4-20-04-2022.xlsx">XLSX</a> </td>
-        <td>Metrics:<br><ul><li>FPS</li></ul><br>Parameters:<br><ul><li>default number of threads in sync mode;</li><li>optimal number of streams in throughput mode, number of streams equals number of requests</li></ul></td>
+        <td>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>default number of threads in sync mode;</li><li>optimal number of streams in throughput mode, number of streams equals number of requests</li></ul></td>
      </tr>
      <tr>
         <td>Intel Distribution of OpenVINO Toolkit</td>
@@ -25,7 +25,7 @@ Performance
         <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/mmst21.zip">ZIP</a>, <a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/mmst21.tar.gz">TAR.GZ</a></td>
         <td><a title="" href="https://itlab-vision.github.io/dl-benchmark/results/benchmarking/OpenVINO-2020.2-public_models-24-05-2020.html">Public Models</a>, <a title="" href="https://itlab-vision.github.io/dl-benchmark/results/benchmarking/OpenVINO-2020.2-intel_models-24-05-2020.html">Intel Models</a></td>
         <td> - </td>
-        <td>FPS; default number of threads in latency mode; optimal number of streams in throughput mode, number of streams equals number of requests</td>
+        <td>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>default number of threads in sync mode;</li><li>optimal number of streams in throughput mode, number of streams equals number of requests</li></ul></td>
      </tr>
      <tr>
         <td>Intel Distribution of OpenVINO Toolkit</td>
@@ -33,7 +33,7 @@ Performance
         <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/R3_2019.zip">ZIP</a>, <a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/R3_2019.tar.gz">TAR.GZ</a></td>
         <td><a title="" href="https://itlab-vision.github.io/dl-benchmark/results/benchmarking/OpenVINO-R3-2019-28-04-2020.html">LINK</a></td>
         <td> - </td>
-        <td>FPS; default number of threads in latency mode; optimal number of streams in throughput mode, number of streams equals number of requests</td>
+        <td>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>default number of threads in sync mode;</li><li>optimal number of streams in throughput mode, number of streams equals number of requests</li></ul></td>
      </tr>
      <tr>
         <td>Intel Distribution of OpenVINO Toolkit</td>
