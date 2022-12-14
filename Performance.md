@@ -17,7 +17,7 @@ Performance
         <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2021.4_2022.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2021.4_2022.tar.gz">TAR.GZ</a></td>
         <td><a title="" href="https://itlab-vision.github.io/dl-benchmark/results/benchmarking/OpenVINO-2021.4-20-04-2022.html">LINK</a> </td>
         <td><a title="" href="https://itlab-vision.github.io/dl-benchmark/results/benchmarking/OpenVINO-2021.4-20-04-2022.xlsx">XLSX</a> </td>
-        <td>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>default number of threads in the latency mode;</li><li>optimal number of streams in the throughput mode, number of streams equals number of requests</li></ul></td>
+        <td>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>Default number of threads in the latency mode</li><li>Optimal number of streams in the throughput mode, number of streams equals number of requests</li></ul></td>
      </tr>
      <tr>
         <td><b>Intel® Distribution<br>of OpenVINO™ Toolkit</b></td>
