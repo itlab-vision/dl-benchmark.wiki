@@ -35,7 +35,7 @@ by default in Ubuntu 20.04).
    **Note:** there is no way to install `tensorflow` and `tensorflow2` packages to the single virtual environment, so to convert `tensorflow2` models, please, create another virtual environment and install `openvino-dev` package with the support of `tensorflow2`:
 
    ```bash
-   pip install openvino-dev[tensorflow2]==2022.1.0`
+   pip install openvino-dev[tensorflow2]==2022.1.0
    ```
 
    If you would like to infer deep models using the [Intel® Distribution of OpenVINO™ Toolkit][openvino-toolkit] (C++ API), please, [install the OpenVINO toolkit from sources][openvino-buildingforlinux] and use `benchmark_app` to gather inference performance metrics.
