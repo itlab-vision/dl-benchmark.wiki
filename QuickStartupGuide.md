@@ -43,7 +43,8 @@ follow instructions.
            <Name>densenet-121</Name>
            <Precision>FP32</Precision>
            <SourceFramework>Caffe</SourceFramework>
-           <Path>/mnt/models/public/densenet-121/FP32</Path>
+           <ModelPath>/mnt/models/public/densenet-121/FP32/densenet-121.xml</ModelPath>
+           <WeightPath>/mnt/models/public/densenet-121/FP32/densenet-121.bin</WeightPath>
        </Model>
        <Dataset>
            <Name>ImageNet</Name>
@@ -81,7 +82,7 @@ follow instructions.
             <Name>densenet-121</Name>
             <Precision>FP32</Precision>
             <SourceFramework>Caffe</SourceFramework>
-            <Directory>/opt/intel/openvino/deployment_tools/tools/model_downloader/public/densenet-121/FP32</Directory>
+            <Directory>/mnt/models/public/densenet-121/FP32</Directory>
         </Model>
         <Parameters>
             <InferenceFramework>OpenVINO DLDT</InferenceFramework>

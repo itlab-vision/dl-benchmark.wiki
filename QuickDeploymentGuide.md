@@ -21,9 +21,6 @@ To deploy DLI, please, follow instructions.
 
 1. Execute `src/deployment/deploy.py` in accordance with `src/deployment/README.md`.
 
-1. Copy the test datasets to the docker image, using the following
-   command line: `docker cp <PathToData> <ContainerName>:/tmp/data`.
-
 **Deployment example**
 
 1. Download Deep Learning Inference Benchmark. Clone repo to the `/tmp`
@@ -52,23 +49,26 @@ To deploy DLI, please, follow instructions.
 1. For definiteness, we select the OpenVINO Docker container. The Dockerfile
    to build this image can be found in the
    `/tmp/dl-benchmark/docker/OpenVINO_DLDT` directory.
-   Before building, you should put the current link to download
-   the OpenVINO toolkit and link to datasets, it should be a git
-   repository. Please, insert correct path in the following line:
+   Before building, you should put the current link to datasets,
+   it should be a git repository. Please, insert correct
+   path in the following line:
 
-   `ARG DOWNLOAD_LINK=<Link to download Intel Distribution of OpenVINO Toolkit>`
    `ARG DATASET_DOWNLOAD_LINK=<Link to dataset project>`
 
 1. To build docker image, please, use the following command:
 
-   `docker build -t OpenVINO_Image . `
+   ```bash
+   docker build -t OpenVINO_Image . 
+   ```
 
    The `build` option searches for the Dockerfile in the current directory
    and builds the image `OpenVINO_Image`.
 
 1. The following step is to add docker image to the archive by the command:
 
-   `docker save OpenVINO_Image > OpenVINO_Image.tar`
+   ```bash
+   docker save OpenVINO_Image > OpenVINO_Image.tar
+   ```
 
 1. After building the image, you need to fill out the configuration file for
    the system deployment script. The configuration file template is located
@@ -92,7 +92,7 @@ To deploy DLI, please, follow instructions.
    </Computers>
    ```
 
-1. To run the deployment script, use the following command: 
+1. To run the deployment script, use the following command:
 
    ```bash
    python3 deploy.py -s 2.2.2.2 -l admin -p admin \
