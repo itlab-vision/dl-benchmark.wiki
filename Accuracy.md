@@ -6,7 +6,7 @@ Accuracy
      <tr>
         <th>Framework</th>
         <th>Version</th>
-        <th>Tag</th>
+        <th>Archive</th>
         <th>HTML</th>
         <th>XLSX</th>
         <th>Comments</th>
