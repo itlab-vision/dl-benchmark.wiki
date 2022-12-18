@@ -134,6 +134,8 @@ follow instructions.
    -s 2.2.2.2 -l admin -p admin -br bench_all_results.csv -acr ac_all_results.csv \
    --ftp_dir results
    ```
+   
+   Please, for details see the [README file](https://github.com/itlab-vision/dl-benchmark/tree/master/src/remote_control#readme).
 
 1. Wait for completing the benchmark and accuracy checker. After completion,
    the `results` directory will contain tables with the benchmarking combined results
