@@ -119,8 +119,8 @@ Manual
             <Name>alexnet</Name>
             <Precision>FP32</Precision>
             <SourceFramework>Caffe</SourceFramework>
-            <ModelPath>/mnt/models/public/alexnet/FP32/alexnet.xml</ModelPath>
-            <WeightsPath>/mnt/models/public/alexnet/FP32/alexnet.bin</WeightsPath>
+            <ModelPath>/media/models/public/alexnet/FP32/alexnet.xml</ModelPath>
+            <WeightsPath>/media/models/public/alexnet/FP32/alexnet.bin</WeightsPath>
         </Model>
         <Dataset>
             <Name>ImageNET</Name>
@@ -171,7 +171,7 @@ scp benchmark_config_tower.xml itmm@10.0.16.125:/home/itmm/ftp/remote
             <Name>alexnet</Name>
             <Precision>FP32</Precision>
             <SourceFramework>Caffe</SourceFramework>
-            <Directory>/mnt/models/public/alexnet/FP32</Directory>
+            <Directory>/media/models/public/alexnet/FP32</Directory>
         </Model>
         <Parameters>
             <InferenceFramework>OpenVINO DLDT</InferenceFramework>
@@ -217,7 +217,7 @@ scp accuracy_checker_config_tower.xml itmm@10.0.16.125:/home/itmm/ftp/remote
            <AccuracyChecker>
                <Config>/home/itmm/ftp/remote/accuracy_checker_config_i3.xml</Config>
                <Executor>docker_container</Executor>
-               <DatasetPath>/mnt/datasets/</DatasetPath>
+               <DatasetPath>/media/datasets/</DatasetPath>
                <DefinitionPath>/home/itmm/validation/open_model_zoo/tools/accuracy_checker/dataset_definitions.yml</DefinitionPath>
                <LogFile>/home/itmm/validation/log_ac.txt</LogFile>
                <ResultFile>/home/itmm/validation/result_ac_table.csv</ResultFile>
@@ -238,7 +238,7 @@ scp accuracy_checker_config_tower.xml itmm@10.0.16.125:/home/itmm/ftp/remote
            <AccuracyChecker>
                <Config>/home/itmm/ftp/remote/accuracy_checker_config_i7.xml</Config>
                <Executor>docker_container</Executor>
-               <DatasetPath>/mnt/datasets/</DatasetPath>
+               <DatasetPath>/media/datasets/</DatasetPath>
                <DefinitionPath>/home/itmm/validation/open_model_zoo/tools/accuracy_checker/dataset_definitions.yml</DefinitionPath>
                <LogFile>/home/itmm/validation/log_ac.txt</LogFile>
                <ResultFile>/home/itmm/validation/result_ac_table.csv</ResultFile>
@@ -259,7 +259,7 @@ scp accuracy_checker_config_tower.xml itmm@10.0.16.125:/home/itmm/ftp/remote
            <AccuracyChecker>
                <Config>/home/itmm/ftp/remote/accuracy_checker_config_tower.xml</Config>
                <Executor>docker_container</Executor>
-               <DatasetPath>/mnt/datasets/</DatasetPath>
+               <DatasetPath>/media/datasets/</DatasetPath>
                <DefinitionPath>/home/itmm/validation/open_model_zoo/tools/accuracy_checker/dataset_definitions.yml</DefinitionPath>
                <LogFile>/home/itmm/validation/log_ac.txt</LogFile>
                <ResultFile>/home/itmm/validation/result_ac_table.csv</ResultFile>
