@@ -5,7 +5,7 @@ General resources
 -----------------
 
 - [Getting started](GettingStarted)
-- Official site ([RU](https://hpc-education.unn.ru/dli-ru), [ENG](https://hpc-education.unn.ru/dli))
+- Official site ([RU](https://hpc-education.unn.ru/dli-ru), [ENG](https://hpc-education.unn.ru/en/dli))
 
 How to build
 -----------------
