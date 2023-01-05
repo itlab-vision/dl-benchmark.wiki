@@ -5,7 +5,7 @@ Ideas
 1. Check models for the following frameworks: [TensorFlow lite][TensorFlow-lite] and [ONNXRuntime][ONNXRuntime].
 1. Develop docker containers for [TensorFlow lite][TensorFlow-lite] and [ONNXRuntime][ONNXRuntime].
 1. Check docker containers for the following frameworks: [Intel® Optimization for Caffe][Intel-Caffe], [Intel® Optimization for TensorFlow][Intel-TensorFlow].
-1. Provide collecting the performance metrics and the accuracy metrics for the following frameworks: [Intel® Optimization for Caffe][Intel-Caffe], [Intel® Optimization for TensorFlow][Intel-TensorFlow].
+1. Provide collecting the performance metrics and the accuracy metrics for the following frameworks: [Intel® Optimization for Caffe][Intel-Caffe], [Intel® Optimization for TensorFlow][Intel-TensorFlow], [TensorFlow lite][TensorFlow-lite] and [ONNXRuntime][ONNXRuntime].
 1. Test prepared step-by-step [manual][manual].
 1. Automate the regular testing of the main scenario correctness, the final collecting of the performance metrics and the accuracy of the available deep models using generally accepted CI/CD tools.
 1. Develop a demo to demonstrate the main scenario of the benchmarking system DLI.
