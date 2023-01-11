@@ -48,8 +48,7 @@ To prepare models and data for benchmarking, please, follow instructions.
 [TBD]
 
 ### ONNX runtime
-omz_converter can be used to obtain a model in onnx format.
-Only PyTorch models can be converted to ONNX format using omz_converter. 
+omz_converter supports exporting of PyTorch models to ONNX format. 
 For more info see [Exporting a PyTorch Model to ONNX Format](https://docs.openvino.ai/latest/openvino_docs_MO_DG_prepare_model_convert_model_Convert_Model_From_PyTorch.html)
 
 1. Create `<working_dir>` directory which will contain models and datasets.
