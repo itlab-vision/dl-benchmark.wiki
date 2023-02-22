@@ -60,4 +60,4 @@ Performance
   </tbody>
 </table>
 
-**Note:** DLI supports two execution modes. The first one is an execution on Docker container, and the second one is a direct execution on the host.
+**Note:** DLI supports two execution modes. The first one is an execution on Docker container (it is named Docker in the table), and the second one is a direct execution on the host (it is named Host in the table).
