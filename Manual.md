@@ -104,7 +104,7 @@ Manual
                      -i ~/dl-benchmark/docker/OpenVINO_DLDT/openvino_22.1.tar \
                      -d /home/itmm/ftp \
                      -n OpenVINO_DLDT \
-                     --machine_list ~/deploy_config.xml \
+                     --machine_list deploy_config.xml \
                      --project_folder /home/itmm/validation/dl-benchmark
    ```
 
