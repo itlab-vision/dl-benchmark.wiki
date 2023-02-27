@@ -49,8 +49,8 @@ Manual
    ```bash
    cd ~
    mkdir validation && cd validation
-   git clone https://github.com/itlab-vision/dl-benchmark.git
-   git clone https://github.com/openvinotoolkit/open_model_zoo.git --recursive --branch 2022.1.0 --single-branch
+   git clone https://github.com/itlab-vision/dl-benchmark.git --depth 1
+   git clone https://github.com/openvinotoolkit/open_model_zoo.git --recursive --branch 2022.1.0 --single-branch --depth 1
    mkdir results
    sudo mount -t cifs -o username=itmm,password=itmm //10.0.32.14/linuxshare /mnt
    ```
