@@ -52,7 +52,7 @@ Manual
    git clone https://github.com/itlab-vision/dl-benchmark.git
    git clone https://github.com/openvinotoolkit/open_model_zoo.git --recursive --branch 2022.1.0 --single-branch
    mkdir results
-   sudo mount -t cifs -o username=itmm,password=itmm //10.0.16.43/linuxshare /mnt
+   sudo mount -t cifs -o username=itmm,password=itmm //10.0.32.14/linuxshare /mnt
    ```
 
    Далее считаем, что по адресу `/mnt` содержатся новые директории: `/mnt/models/` - директория с моделями и  `/mnt/datasets` - директория с наборами данных для запуска модуля оценки качества работы моделей.
@@ -68,7 +68,7 @@ Manual
    <?xml version="1.0" encoding="utf-8" ?>
    <Computers>
        <Computer>
-           <IP>10.0.16.31</IP>
+           <IP>10.0.32.12</IP>
            <Login>itmm</Login>
            <Password>itmm</Password>
            <OS>Linux</OS>
@@ -77,7 +77,7 @@ Manual
            <ModelFolder>/mnt/models</ModelFolder>
        </Computer>
        <Computer>
-           <IP>10.0.16.76</IP>
+           <IP>10.0.32.13</IP>
            <Login>itmm</Login>
            <Password>itmm</Password>
            <OS>Linux</OS>
@@ -86,7 +86,7 @@ Manual
            <ModelFolder>/mnt/models</ModelFolder>
        </Computer>
        <Computer>
-           <IP>10.0.16.21</IP>
+           <IP>10.0.32.16</IP>
            <Login>itmm</Login>
            <Password>itmm</Password>
            <OS>Linux</OS>
@@ -100,7 +100,7 @@ Manual
 4. Запустить модуль автоматического развертывания системы, используя [руководство][config].
 
    ```bash
-   python3 deploy.py -s 10.0.16.125 -l itmm -p itmm \
+   python3 deploy.py -s 10.0.32.15 -l itmm -p itmm \
                      -i ~/dl-benchmark/docker/OpenVINO_DLDT/openvino_22.1.tar \
                      -d /home/itmm/ftp \
                      -n OpenVINO_DLDT \
@@ -108,7 +108,7 @@ Manual
                      --project_folder /home/itmm/validation/dl-benchmark
    ```
 
-   Скрипт копирует архив с Docker-образом на FTP-сервер (в данном примере IP-адрес FTP-сервера - 10.0.16.125,
+   Скрипт копирует архив с Docker-образом на FTP-сервер (в данном примере IP-адрес FTP-сервера - 10.0.32.15,
    после чего уже с FTP-сервера скрипт копирует его на все удаленные узлы,
    описанные в соответствующем конфигурационном файле, а после развертывает их.
 
@@ -162,9 +162,9 @@ Manual
 Для определенности в примере на FTP-сервере конфигурационные файлы сохраняются по адресу `/home/itmm/ftp/remote`.
 
 ```bash
-scp benchmark_config_i3.xml itmm@10.0.16.125:/home/itmm/ftp/remote
-scp benchmark_config_i7.xml itmm@10.0.16.125:/home/itmm/ftp/remote
-scp benchmark_config_tower.xml itmm@10.0.16.125:/home/itmm/ftp/remote
+scp benchmark_config_i3.xml itmm@10.0.32.15:/home/itmm/ftp/remote
+scp benchmark_config_i7.xml itmm@10.0.32.15:/home/itmm/ftp/remote
+scp benchmark_config_tower.xml itmm@10.0.32.15:/home/itmm/ftp/remote
 ```
 
 ## Подготовка конфигурационного файла для модуля проверки качества работы глубоких моделей
@@ -200,9 +200,9 @@ scp benchmark_config_tower.xml itmm@10.0.16.125:/home/itmm/ftp/remote
 конфигурационные файлы на FTP-сервере сохраняются по адресу `/home/itmm/ftp/remote`.
 
 ```bash
-scp accuracy_checker_config_i3.xml itmm@10.0.16.125:/home/itmm/ftp/remote
-scp accuracy_checker_config_i7.xml itmm@10.0.16.125:/home/itmm/ftp/remote
-scp accuracy_checker_config_tower.xml itmm@10.0.16.125:/home/itmm/ftp/remote
+scp accuracy_checker_config_i3.xml itmm@10.0.32.15:/home/itmm/ftp/remote
+scp accuracy_checker_config_i7.xml itmm@10.0.32.15:/home/itmm/ftp/remote
+scp accuracy_checker_config_tower.xml itmm@10.0.32.15:/home/itmm/ftp/remote
 ```
 
 ## Удаленный запуск экспериментов
@@ -218,7 +218,7 @@ scp accuracy_checker_config_tower.xml itmm@10.0.16.125:/home/itmm/ftp/remote
    <?xml version="1.0" encoding="utf-8" ?>
    <Computers>
        <Computer>
-           <IP>10.0.16.31</IP>
+           <IP>10.0.32.16</IP>
            <Login>itmm</Login>
            <Password>itmm</Password>
            <OS>Linux</OS>
@@ -239,7 +239,7 @@ scp accuracy_checker_config_tower.xml itmm@10.0.16.125:/home/itmm/ftp/remote
            </AccuracyChecker>
        </Computer>
        <Computer>
-           <IP>10.0.16.76</IP>
+           <IP>10.0.32.12</IP>
            <Login>itmm</Login>
            <Password>itmm</Password>
            <OS>Linux</OS>
@@ -260,7 +260,7 @@ scp accuracy_checker_config_tower.xml itmm@10.0.16.125:/home/itmm/ftp/remote
            </AccuracyChecker>
        </Computer>
            <Computer>
-           <IP>10.0.16.21</IP>
+           <IP>10.0.32.13</IP>
            <Login>itmm</Login>
            <Password>itmm</Password>
            <OS>Linux</OS>
@@ -294,7 +294,7 @@ scp accuracy_checker_config_tower.xml itmm@10.0.16.125:/home/itmm/ftp/remote
 
    ```bash
     python3 remote_start.py -c /home/itmm/ftp/remote/config.xml \
-                            -s 10.0.16.125 -l itmm -p itmm \
+                            -s 10.0.32.15 -l itmm -p itmm \
                             -br benchmark_results.csv \
                             -acr accuracy_checker_results.csv \
                             --ftp_dir /home/itmm/ftp/results
