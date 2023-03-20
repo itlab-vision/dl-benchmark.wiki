@@ -43,38 +43,49 @@ To prepare models and data for benchmarking, please, follow instructions.
 
 [TBD]
 
-### Intel® Optimization for TensorFlow
+### Intel® Optimizations for TensorFlow
 
 [TBD]
 
-### ONNX runtime
-omz_converter supports exporting of PyTorch models to ONNX format. 
+### ONNX Runtime
+
+`omz_converter` supports exporting of PyTorch-models to ONNX-format. 
 For more info see [Exporting a PyTorch Model to ONNX Format](https://docs.openvino.ai/latest/openvino_docs_MO_DG_prepare_model_convert_model_Convert_Model_From_PyTorch.html)
 
 1. Create `<working_dir>` directory which will contain models and datasets.
 
-    ```bash
-    mkdir <working_dir>
-    ```  
+   ```bash
+   mkdir <working_dir>
+   ```
 
 1. Download models using the OpenVINO Model Downloader tool to
    the `<working_dir>` directory:
 
-    ```bash
-    omz_downloader --all --output_dir <working_dir> --cache_dir <cache_dir>
-    ``` 
+   ```bash
+   omz_downloader --all --output_dir <working_dir> --cache_dir <cache_dir>
+   ```
    or
-    ```bash
-    omz_downloader --name <model_name> --output_dir <working_dir> --cache_dir <cache_dir>
-    ``` 
+   ```bash
+   omz_downloader --name <model_name> --output_dir <working_dir> --cache_dir <cache_dir>
+   ```
 
 1. Convert models using the OpenVINO Model Converter tool to
    the `<working_dir>` directory:
 
-    ```bash
-    omz_converter --output_dir <working_dir> --download_dir <working_dir>
-    ``` 
-   output_dir will contain model converted to onnx format. 
+   ```bash
+   omz_converter --output_dir <working_dir> --download_dir <working_dir>
+   ```
 
-### Tensorflow-lite
-   TBD
+   `output_dir` will contain model converted to ONNX-format. 
+
+### TensorFlow Lite
+
+[TBD]
+
+### MXNet
+
+To infer MXNet-models it is required to install GluonCV python package.
+
+```bash
+pip install gluoncv[full]
+```

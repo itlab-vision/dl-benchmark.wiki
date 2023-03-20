@@ -49,6 +49,8 @@ Checked models for supported frameworks:
 - Checked models inferring by Intel® Distribution of OpenVINO™ toolkit ([public models][openvino-public-models], [Intel models][openvino-intel-models])
 - [Checked models][caffe-models] inferring by Intel® Optimization for Caffe
 - [Checked models][tensorflow-models] inferring by Intel® Optimization for TensorFlow
+- [Checked models][tensorflowlite-models] inferring by TensorFlow Lite
+- [Checked models][mxnet-models] inferring by MXNet
 
 Parameters:
 
@@ -77,3 +79,6 @@ Results:
 [openvino-intel-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_intel_models.md
 [caffe-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_caffe.md
 [tensorflow-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tensorflow.md
+[tensorflowlite-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tensorflowlite.md
+[mxnet-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_mxnet.md
+
