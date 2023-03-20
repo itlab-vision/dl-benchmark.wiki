@@ -75,8 +75,8 @@ Results:
 [LFW]: http://vis-www.cs.umass.edu/lfw/index.html
 [VGGFace2]: http://www.robots.ox.ac.uk/~vgg/data/vgg_face2
 [WiderFace]: http://shuoyang1213.me/WIDERFACE
-[openvino-public-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results.md
-[openvino-intel-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_intel_models.md
+[openvino-public-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_openvino_public_models.md
+[openvino-intel-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_openvino_intel_models.md
 [caffe-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_caffe.md
 [tensorflow-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tensorflow.md
 [tensorflowlite-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tensorflowlite.md
