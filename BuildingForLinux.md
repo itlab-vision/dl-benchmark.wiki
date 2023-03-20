@@ -11,6 +11,7 @@ DLI supports several inference frameworks:
    - [Intel® Optimization for TensorFlow][intel-tensorflow].
    - [TensorFlow Lite][tensorflow-lite].
    - [ONNX Runtime][onnx-runtime].
+   - [MXNet][mxnet].
 
 ## Common pre-requisites
 
@@ -63,8 +64,6 @@ by default in Ubuntu 20.04).
    and follow [Benchmark C++ tool build instructions][openvino-benchmark-app-build] to get OpenVINO C++ benchmark app built.
 
 ## Intel-caffe pre-requisites
-
-
    If you prefer [Intel® Optimization for Caffe][intel-caffe] to infer deep neural networks, please, install [Miniconda][miniconda] or [Anaconda][anaconda] and corresponding package `intel caffe`.
 
    ```bash
@@ -91,11 +90,12 @@ by default in Ubuntu 20.04).
 <!-- LINKS -->
 [openvino-toolkit]: https://software.intel.com/en-us/openvino-toolkit
 [openvino-benchmark-app-build]: https://github.com/openvinotoolkit/openvino/tree/master/samples/cpp/benchmark_app
-[openvino-download-page]: https://storage.openvinotoolkit.org/repositories/openvino/packages/
+[openvino-download-page]: https://storage.openvinotoolkit.org/repositories/openvino/packages
 [intel-caffe]: https://github.com/intel/caffe
 [intel-tensorflow]: https://www.intel.com/content/www/us/en/developer/articles/guide/optimization-for-tensorflow-installation-guide.html
 [miniconda]: https://conda.io/miniconda.html
 [anaconda]: https://www.anaconda.com/download
 [openvino-buildingforlinux]: https://github.com/openvinotoolkit/openvino/wiki/BuildingForLinux
-[onnx-runtime]: https://onnxruntime.ai/
-[tensorflow-lite]: https://www.tensorflow.org/lite/
+[onnx-runtime]: https://onnxruntime.ai
+[tensorflow-lite]: https://www.tensorflow.org/lite
+[mxnet]: https://mxnet.apache.org/versions/1.9.1
