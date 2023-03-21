@@ -61,7 +61,7 @@ using `omz_converter`.
 omz_converter --name <model_name> --output_dir <working_dir> \
               --download_dir <working_dir>
 ```
-For several models its required to export PYTHONPATH before model convertation.
+For several models its required to export `PYTHONPATH` before model convertation.
 
 ```bash
 export PYTHONPATH=`pwd`:`pwd`/<model_name>/models/research/slim
