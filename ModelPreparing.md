@@ -14,16 +14,16 @@ To prepare models and data for benchmarking, please, follow instructions.
 1. Download models using the OpenVINO Model Downloader tool to
    the `<working_dir>` directory:
 
-    ```bash
-    omz_downloader --all --output_dir <working_dir> --cache_dir <cache_dir>
-    ``` 
+   ```bash
+   omz_downloader --all --output_dir <working_dir> --cache_dir <cache_dir>
+   ``` 
 
 1. Convert models using the OpenVINO Model Converter tool to
    the `<working_dir>` directory:
 
-    ```bash
-    omz_converter --output_dir <working_dir> --download_dir <working_dir>
-    ``` 
+   ```bash
+   omz_converter --output_dir <working_dir> --download_dir <working_dir>
+   ``` 
 
 1. (Optional) Convert models to the INT8 precision:
 
@@ -45,7 +45,27 @@ To prepare models and data for benchmarking, please, follow instructions.
 
 ### Intel® Optimizations for TensorFlow
 
-[TBD]
+We used OMZ-models for performance analysis. To download these models,
+please, use the OpenVINO Model Downloader tool described earlier
+and load TensorFlow-models by names.
+
+```bash
+omz_downloader --name <model_name> --output_dir <working_dir> --cache_dir <cache_dir>
+```
+
+Models stored in pb- or meta-format can be inferred directly.
+Models stored in the h5-format should be converted to te pb-format
+using `omz_converter`.
+
+```bash
+omz_converter --name <model_name> --output_dir <working_dir> \
+              --download_dir <working_dir>
+```
+For several models its required to export PYTHONPATH before model convertation.
+
+```bash
+export PYTHONPATH=`pwd`:`pwd`/<model_name>/models/research/slim
+```
 
 ### ONNX Runtime
 
@@ -62,11 +82,13 @@ For more info see [Exporting a PyTorch Model to ONNX Format](https://docs.openvi
    the `<working_dir>` directory:
 
    ```bash
-   omz_downloader --all --output_dir <working_dir> --cache_dir <cache_dir>
+   omz_downloader --all --output_dir <working_dir> \
+                  --cache_dir <cache_dir>
    ```
    or
    ```bash
-   omz_downloader --name <model_name> --output_dir <working_dir> --cache_dir <cache_dir>
+   omz_downloader --name <model_name> --output_dir <working_dir> \
+                  --cache_dir <cache_dir>
    ```
 
 1. Convert models using the OpenVINO Model Converter tool to
@@ -80,7 +102,18 @@ For more info see [Exporting a PyTorch Model to ONNX Format](https://docs.openvi
 
 ### TensorFlow Lite
 
-[TBD]
+We used TensorFlow-models from the OpenVINO™ Toolkit Open Model Zoo.
+These models we converted into tflite-format using the internal
+conveter (`src/model_converters/tflite_conveter.py`).
+
+```bash
+python tflite_converter.py --model-path <model_path> \
+                           --input-names <inputs> \
+                           --output-names <outputs> \
+                           --source-framework tf
+```
+
+Also we inferred several models from [TF hub][tf-hub].
 
 ### MXNet
 
@@ -89,3 +122,7 @@ To infer MXNet-models it is required to install GluonCV python package.
 ```bash
 pip install gluoncv[full]
 ```
+
+
+<!-- LINKS -->
+[tf-hub]: https://tfhub.dev
