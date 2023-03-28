@@ -12,6 +12,8 @@ DLI supports several inference frameworks:
 - [TensorFlow Lite][tensorflow-lite].
 - [ONNX Runtime][onnx-runtime].
 - [MXNet][mxnet].
+- [OpenCV DNN CPP][opencv-dnn]
+
 
 ## Common pre-requisites
 
@@ -82,7 +84,7 @@ pip install intel-tensorflow
 ## ONNX Runtime build procedure
 
 ONNX Runtime requires to be built from sources along with dedicated benchmark tool.
-Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark/tree/master/src/onnxruntime_benchmark#onnx-runtime-benchmark) to build binaries.
+Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark/tree/master/src/cpp_dl_benchmark/onnxruntime_launcher#build-onnx-runtime-benchmark) to build binaries.
 
 ## TF lite pre-requisites
 
@@ -100,6 +102,11 @@ If you would like to infer deep models using MXNet please install `mxnet` python
 pip install mxnet
 ```
 
+## OpenCV DNN CPP build procedure
+
+OpenCV DNN CPP requires to be built from sources along with dedicated benchmark tool.
+Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark/tree/master/src/cpp_dl_benchmark/opencv_launcher#build-opencv-dnn-benchmark) to build binaries.
+
 
 <!-- LINKS -->
 [openvino-toolkit]: https://software.intel.com/en-us/openvino-toolkit
@@ -113,3 +120,4 @@ pip install mxnet
 [onnx-runtime]: https://onnxruntime.ai
 [tensorflow-lite]: https://www.tensorflow.org/lite
 [mxnet]: https://mxnet.apache.org/versions/1.9.1
+[opencv-dnn]: https://docs.opencv.org/4.7.0/d2/d58/tutorial_table_of_content_dnn.html
