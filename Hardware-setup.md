@@ -1,0 +1,80 @@
+# Hardware setup
+
+## Setup OS (Ubuntu 20.04 LTS)
+
+1. Create root password
+    ```bash
+    sudo passwd root
+    ```
+
+1. Install last drivers
+    ```bash
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo ubuntu-drivers autoinstall
+    sudo reboot
+    ```
+
+1. Enable remote access via SSH
+    ```bash
+    sudo apt install openssh-server
+    sudo systemctl status ssh
+    sudo systemctl enable ssh
+    sudo ufw allow ssh
+    ```
+
+1. Install Git
+    ```bash
+    sudo apt-get install git
+    ```
+
+1. Install docker with root dirs support (for compiling Docker images from Docker)
+    ```bash
+    curl -fsSL https://get.docker.com/ -o get-docker.sh
+    DRY_RUN=1 sudo sh ./get-docker.sh
+    ```
+
+1. Install pip for Python
+    ```bash
+    sudo apt-get install python3-pip
+    ```
+
+1. Install useful software (optional)
+    ```bash
+    sudo apt-get install htop
+    sudo apt-get install net-tools
+    ```
+
+1. Add static IP for device (optional)
+
+
+## Setup Jenkins
+
+1. Create directory for Jenkins
+    ```bash
+    mkdir -m 777 -p /home/itmm/jenkins
+    ```
+
+1. Run Jenkins Docker image
+    ```bash
+    sudo docker run \
+   -u 0 \
+   --privileged \
+   -d\
+   -v /home/itmm/jenkins:/var/jenkins_home \
+   -v /var/run/docker.sock:/var/run/docker.sock \
+   -v $(which docker):/usr/bin/docker \
+   -p 8080:8080 \
+   -p 50000:50000 \
+   --name dli-jenkins \
+   -it jenkins/jenkins:lts-jdk11
+
+    ```
+
+1. Open Jenkins webpage in browser: `<machine_ip>:8080` and finish setup (create user, etc)
+
+1. In Jenkins settings set the maximum number of concurrent jobs to 1
+
+1. In Jenkins settings install additional plugins: 
+    - SSH Build Agents
+    - SSH Pipeline Steps
