@@ -1,6 +1,4 @@
-# Hardware setup
-
-## Setup OS (Ubuntu 20.04 LTS)
+# Setup OS (Ubuntu 20.04 LTS)
 
 1. Create root password
     ```bash
@@ -48,7 +46,7 @@
 1. Add static IP for device (optional)
 
 
-## Setup Jenkins
+# Setup Jenkins
 
 1. Create directory for Jenkins
     ```bash
