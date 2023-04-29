@@ -123,6 +123,10 @@ To infer MXNet-models it is required to install GluonCV python package.
 pip install gluoncv[full]
 ```
 
+### OpenCV DNN Python
+
+[TBD]
+
 ### OpenCV DNN Cpp
 
 We used TensorFlow, Caffe and ONNX models from the OpenVINO™ Toolkit Open Model Zoo.
