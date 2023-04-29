@@ -50,8 +50,10 @@ Checked models for supported frameworks:
 - [Checked models][caffe-models] inferring by Intel® Optimization for Caffe
 - [Checked models][tensorflow-models] inferring by Intel® Optimizations for TensorFlow
 - [Checked models][tensorflowlite-models] inferring by TensorFlow Lite
+- Checked models inferring by ONNXRuntime
 - [Checked models][mxnet-models] inferring by MXNet
 - [Checked models][opencv-dnn-python] inferring by OpenCV DNN (Python API)
+- Checked models inferring by OpenCV DNN (CPP API)
 
 Parameters:
 
