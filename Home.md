@@ -51,6 +51,7 @@ Checked models for supported frameworks:
 - [Checked models][tensorflow-models] inferring by Intel® Optimizations for TensorFlow
 - [Checked models][tensorflowlite-models] inferring by TensorFlow Lite
 - [Checked models][mxnet-models] inferring by MXNet
+- [Checked models][opencv-dnn-python] inferring by OpenCV DNN (Python API)
 
 Parameters:
 
@@ -81,4 +82,4 @@ Results:
 [tensorflow-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tensorflow.md
 [tensorflowlite-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tflite.md
 [mxnet-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_mxnet.md
-
+[opencv-dnn-python]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_opencv.md
