@@ -102,11 +102,13 @@ If you would like to infer deep models using MXNet please install `mxnet` python
 pip install mxnet
 ```
 
-## OpenCV DNN (Python API) pre-requisites
+## OpenCV DNN pre-requisites
+
+### Python API
 
 [TBD]
 
-## OpenCV DNN (C++ API) build procedure
+### C++ API
 
 OpenCV DNN CPP requires to be built from sources along with dedicated benchmark tool.
 Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark/tree/master/src/cpp_dl_benchmark/opencv_launcher#build-opencv-dnn-benchmark) to build binaries.
