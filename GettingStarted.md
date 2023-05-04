@@ -12,6 +12,6 @@ You can also find [benchmarking results and accuracies of the well-known models 
 
 <!-- LINKS -->
 [BUILD]: https://github.com/itlab-vision/dl-benchmark/wiki#how-to-build
-[DEPLOY]: https://github.com/itlab-vision/dl-benchmark/wiki#how-to-deploy
+[DEPLOY]: https://github.com/itlab-vision/dl-benchmark/wiki#how-to-deploy-and-run
 [CONTRIBUTE]: https://github.com/itlab-vision/dl-benchmark/wiki#developer-documentation
 [RESULTS]: https://github.com/itlab-vision/dl-benchmark/wiki#benchmarking-results
