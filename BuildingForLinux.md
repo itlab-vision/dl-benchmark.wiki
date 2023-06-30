@@ -135,3 +135,4 @@ Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark
 [tensorflow-lite]: https://www.tensorflow.org/lite
 [mxnet]: https://mxnet.apache.org/versions/1.9.1
 [opencv-dnn]: https://docs.opencv.org/4.7.0/d2/d58/tutorial_table_of_content_dnn.html
+[pytorch]: https://pytorch.org
