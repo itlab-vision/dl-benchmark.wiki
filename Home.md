@@ -83,7 +83,7 @@ Results:
 [caffe-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_caffe.md
 [tensorflow-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tensorflow.md
 [tensorflowlite-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tflite.md
-[mxnet-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_mxnet.md
+[mxnet-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_mxnet_gluon_modelzoo.md
 [opencv-dnn-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_opencv.md
 [onnxruntime-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_onnxruntime.md
 [pytorch-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_pytorch.md
