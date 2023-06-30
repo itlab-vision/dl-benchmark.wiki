@@ -17,8 +17,8 @@ Performance
         <td>2022.2</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2022.2.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2022.2.tar.gz">TAR.GZ</a></td>
         <td>Docker</td>
-        <td align=center><a title="" href="">LINK</a></td>
-        <td align=center><a title="" href="">XLSX</a></td>
+        <td align=center><a title="">LINK</a></td>
+        <td align=center><a title="">XLSX</a></td>
         <td>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>Default number of threads in the latency mode</li><li>Optimal number of streams in the throughput mode, number of streams equals number of requests</li></ul></td>
      </tr>
      <tr>
@@ -26,8 +26,8 @@ Performance
         <td>2022.2</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2022.2.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2022.2.tar.gz">TAR.GZ</a></td>
         <td>Host</td>
-        <td align=center><a title="" href="">LINK</a></td>
-        <td align=center><a title="" href="">XLSX</a></td>
+        <td align=center><a title="">LINK</a></td>
+        <td align=center><a title="">XLSX</a></td>
         <td>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>Default number of threads in the latency mode</li><li>Optimal number of streams in the throughput mode, number of streams equals number of requests</li></ul></td>
      </tr>
      <tr>
