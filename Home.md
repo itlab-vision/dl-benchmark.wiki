@@ -50,10 +50,10 @@ Checked models for supported frameworks:
 - [Checked models][caffe-models] inferring by Intel® Optimization for Caffe
 - [Checked models][tensorflow-models] inferring by Intel® Optimizations for TensorFlow
 - [Checked models][tensorflowlite-models] inferring by TensorFlow Lite
-- Checked models inferring by ONNXRuntime
+- [Checked models][onnxruntime-models] inferring by ONNX Runtime
 - [Checked models][mxnet-models] inferring by MXNet (Gluon API)
-- [Checked models][opencv-dnn-python] inferring by OpenCV DNN (Python API)
-- Checked models inferring by OpenCV DNN (C++ API)
+- [Checked models][opencv-dnn-models] inferring by OpenCV DNN
+- [Checked models][pytorch-models] inferring by PyTorch
 
 Parameters:
 
@@ -84,4 +84,6 @@ Results:
 [tensorflow-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tensorflow.md
 [tensorflowlite-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tflite.md
 [mxnet-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_mxnet.md
-[opencv-dnn-python]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_opencv.md
+[opencv-dnn-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_opencv.md
+[onnxruntime-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_onnxruntime.md
+[pytorch-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_pytorch.md
