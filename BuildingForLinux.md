@@ -10,9 +10,10 @@ DLI supports several inference frameworks:
 - [Intel® Optimization for Caffe][intel-caffe].
 - [Intel® Optimization for TensorFlow][intel-tensorflow].
 - [TensorFlow Lite][tensorflow-lite].
-- [ONNX Runtime][onnx-runtime].
-- [MXNet][mxnet] (Gluon API).
+- [ONNX Runtime][onnx-runtime] (C++ and Python APIs).
+- [MXNet][mxnet] (GluonCV).
 - [OpenCV DNN][opencv-dnn] (C++ and Python APIs).
+- [PyTorch][pytorch].
 
 
 ## Common pre-requisites
@@ -32,6 +33,7 @@ DLI supports several inference frameworks:
    source ~/dl-benchmark-env/bin/activate
    python3 -m pip install --upgrade pip
    ```
+
 1. Clone repository.
 
    ```bash
@@ -81,7 +83,13 @@ If you would like to infer deep models using the [Intel® Optimization for Tenso
 pip install intel-tensorflow
 ```
 
-## ONNX Runtime build procedure
+## ONNX Runtime
+
+### Python API
+
+[TBD]
+
+### C++ API
 
 ONNX Runtime requires to be built from sources along with dedicated benchmark tool.
 Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark/tree/master/src/cpp_dl_benchmark/onnxruntime_launcher#build-onnx-runtime-benchmark) to build binaries.
