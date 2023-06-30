@@ -121,6 +121,10 @@ pip install mxnet
 OpenCV DNN CPP requires to be built from sources along with dedicated benchmark tool.
 Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark/tree/master/src/cpp_dl_benchmark/opencv_launcher#build-opencv-dnn-benchmark) to build binaries.
 
+## PyTorch pre-requisites
+
+[TBD]
+
 
 <!-- LINKS -->
 [openvino-toolkit]: https://software.intel.com/en-us/openvino-toolkit
