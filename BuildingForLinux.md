@@ -87,7 +87,9 @@ pip install intel-tensorflow
 
 ### Python API
 
-[TBD]
+```bash
+pip install onnxruntime
+```
 
 ### C++ API
 
@@ -123,7 +125,9 @@ Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark
 
 ## PyTorch pre-requisites
 
-[TBD]
+```bash
+pip install torch torchvision torchaudio
+```
 
 
 <!-- LINKS -->
