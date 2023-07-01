@@ -87,6 +87,8 @@ pip install intel-tensorflow
 
 ### Python API
 
+To infer deep learning models using ONNX Runtime (Python API), please, install the corresponding package.
+
 ```bash
 pip install onnxruntime
 ```
@@ -96,9 +98,9 @@ pip install onnxruntime
 ONNX Runtime requires to be built from sources along with dedicated benchmark tool.
 Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark/tree/master/src/cpp_dl_benchmark/onnxruntime_launcher#build-onnx-runtime-benchmark) to build binaries.
 
-## TF lite pre-requisites
+## TensorFlow lite pre-requisites
 
-To infer deep learning models using tensorflow-lite framework please install `tensorflow` python package.
+To infer deep learning models using the TensorFlow lite framework please install `tensorflow` python package.
 
 ```bash
 pip install tensorflow
@@ -124,6 +126,10 @@ OpenCV DNN CPP requires to be built from sources along with dedicated benchmark 
 Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark/tree/master/src/cpp_dl_benchmark/opencv_launcher#build-opencv-dnn-benchmark) to build binaries.
 
 ## PyTorch pre-requisites
+
+### Python API
+
+To infer deep learning models using PyTorch, please, install the following packages:
 
 ```bash
 pip install torch torchvision torchaudio
