@@ -127,6 +127,10 @@ pip install gluoncv[full]
 
 We used TensorFlow, Caffe and ONNX models from the OpenVINO Toolkit Open Model Zoo.
 
+### PyTorch
+
+[TBD]
+
 
 <!-- LINKS -->
 [tf-hub]: https://tfhub.dev
