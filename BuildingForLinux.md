@@ -11,7 +11,7 @@ DLI supports several inference frameworks:
 - [Intel® Optimization for TensorFlow][intel-tensorflow].
 - [TensorFlow Lite][tensorflow-lite].
 - [ONNX Runtime][onnx-runtime] (C++ and Python APIs).
-- [MXNet][mxnet] (GluonCV).
+- [MXNet][mxnet] (Gluon API).
 - [OpenCV DNN][opencv-dnn] (C++ and Python APIs).
 - [PyTorch][pytorch].
 
