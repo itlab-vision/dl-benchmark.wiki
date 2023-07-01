@@ -83,7 +83,7 @@ If you would like to infer deep models using the [Intel® Optimization for Tenso
 pip install intel-tensorflow
 ```
 
-## ONNX Runtime
+## ONNX Runtime pre-requisites
 
 ### Python API
 
