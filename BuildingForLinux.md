@@ -47,7 +47,7 @@ DLI supports several inference frameworks:
     pip install -r ~/dl-benchmark/requirements.txt
     ```
 
-## OpenVINO framework pre-requisites
+## OpenVINO toolkit pre-requisites
 
 ### Python API
 
