@@ -150,6 +150,12 @@ Manual
             <AsyncRequestCount></AsyncRequestCount>
             <ThreadCount></ThreadCount>
             <StreamCount></StreamCount>
+            <!-- The following options may be missing -->
+            <Frontend></Frontend>
+            <InputShape></InputShape>
+            <Layout></Layout>
+            <Mean></Mean>
+            <InputScale></InputScale>
         </FrameworkDependent>
     </Test>
 </Tests>
