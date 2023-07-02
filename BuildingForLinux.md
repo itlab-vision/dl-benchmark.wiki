@@ -85,6 +85,8 @@ pip install intel-tensorflow
 
 ## TensorFlow lite pre-requisites
 
+### Python API
+
 To infer deep learning models using the TensorFlow lite framework please install `tensorflow` python package.
 
 ```bash
@@ -107,6 +109,8 @@ ONNX Runtime requires to be built from sources along with dedicated benchmark to
 Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark/tree/master/src/cpp_dl_benchmark/onnxruntime_launcher#build-onnx-runtime-benchmark) to build binaries.
 
 ## MXNet pre-requisites
+
+### Python API
 
 If you would like to infer deep models using MXNet please install `mxnet` python package.
 
