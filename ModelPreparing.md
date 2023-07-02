@@ -67,10 +67,25 @@ For several models its required to export `PYTHONPATH` before model convertation
 export PYTHONPATH=`pwd`:`pwd`/<model_name>/models/research/slim
 ```
 
+### TensorFlow Lite
+
+We used TensorFlow-models from the OpenVINO™ Toolkit Open Model Zoo.
+These models we converted into tflite-format using the internal
+conveter (`src/model_converters/tflite_conveter.py`).
+
+```bash
+python tflite_converter.py --model-path <model_path> \
+                           --input-names <inputs> \
+                           --output-names <outputs> \
+                           --source-framework tf
+```
+
+Also we inferred several models from [TF hub][tf-hub].
+
 ### ONNX Runtime
 
 `omz_converter` supports exporting of PyTorch-models to ONNX-format. 
-For more info see [Exporting a PyTorch Model to ONNX Format](https://docs.openvino.ai/latest/openvino_docs_MO_DG_prepare_model_convert_model_Convert_Model_From_PyTorch.html)
+For more info see [Exporting a PyTorch Model to ONNX Format](https://docs.openvino.ai/latest/openvino_docs_MO_DG_prepare_model_convert_model_Convert_Model_From_PyTorch.html).
 
 1. Create `<working_dir>` directory which will contain models and datasets.
 
@@ -100,21 +115,6 @@ For more info see [Exporting a PyTorch Model to ONNX Format](https://docs.openvi
 
    `output_dir` will contain model converted to ONNX-format. 
 
-### TensorFlow Lite
-
-We used TensorFlow-models from the OpenVINO™ Toolkit Open Model Zoo.
-These models we converted into tflite-format using the internal
-conveter (`src/model_converters/tflite_conveter.py`).
-
-```bash
-python tflite_converter.py --model-path <model_path> \
-                           --input-names <inputs> \
-                           --output-names <outputs> \
-                           --source-framework tf
-```
-
-Also we inferred several models from [TF hub][tf-hub].
-
 ### MXNet
 
 To infer MXNet-models it is required to install GluonCV python package.
@@ -125,7 +125,7 @@ pip install gluoncv[full]
 
 ### OpenCV DNN
 
-We used TensorFlow, Caffe and ONNX models from the OpenVINO Toolkit Open Model Zoo.
+We used TensorFlow, Caffe and ONNX models from the OpenVINO™ Toolkit Open Model Zoo.
 
 ### PyTorch
 
