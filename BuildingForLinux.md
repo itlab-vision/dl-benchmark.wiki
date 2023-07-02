@@ -6,14 +6,14 @@ This manual is for Ubuntu 20.04, for other OS it may be different.
 
 DLI supports several inference frameworks:
 
-- [Intel® Distribution of OpenVINO™ Toolkit][openvino-toolkit].
-- [Intel® Optimization for Caffe][intel-caffe].
-- [Intel® Optimization for TensorFlow][intel-tensorflow].
-- [TensorFlow Lite][tensorflow-lite].
+- [Intel® Distribution of OpenVINO™ Toolkit][openvino-toolkit] (C++ and Python APIs).
+- [Intel® Optimization for Caffe][intel-caffe] (Python API).
+- [Intel® Optimization for TensorFlow][intel-tensorflow] (Python API).
+- [TensorFlow Lite][tensorflow-lite] (Python API).
 - [ONNX Runtime][onnx-runtime] (C++ and Python APIs).
 - [MXNet][mxnet] (Python Gluon API).
 - [OpenCV DNN][opencv-dnn] (C++ and Python APIs).
-- [PyTorch][pytorch].
+- [PyTorch][pytorch] (Python API).
 
 
 ## Common pre-requisites
