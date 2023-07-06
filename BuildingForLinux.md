@@ -8,12 +8,12 @@ DLI supports several inference frameworks:
 
 - [Intel® Distribution of OpenVINO™ Toolkit][openvino-toolkit] (C++ and Python APIs).
 - [Intel® Optimization for Caffe][intel-caffe] (Python API).
-- [Intel® Optimization for TensorFlow][intel-tensorflow] (Python API).
-- [TensorFlow Lite][tensorflow-lite] (Python API).
+- [Intel® Optimizations for TensorFlow][intel-tensorflow] (Python API).
+- [TensorFlow Lite][tensorflow-lite] (C++ and Python APIs).
 - [ONNX Runtime][onnx-runtime] (C++ and Python APIs).
 - [MXNet][mxnet] (Python Gluon API).
 - [OpenCV DNN][opencv-dnn] (C++ and Python APIs).
-- [PyTorch][pytorch] (Python API).
+- [PyTorch][pytorch] (C++ and Python APIs).
 
 
 ## Common pre-requisites
@@ -93,6 +93,11 @@ To infer deep learning models using the TensorFlow lite framework please install
 pip install tensorflow
 ```
 
+### C++ API
+
+TensorFlow lite CPP requires to be built from sources along with dedicated benchmark tool.
+Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark/blob/master/src/cpp_dl_benchmark/tflite_launcher/README.md#build-tensorflow-lite-benchmark) to build binaries.
+
 ## ONNX Runtime pre-requisites
 
 ### Python API
@@ -138,6 +143,11 @@ To infer deep learning models using PyTorch, please, install the following packa
 ```bash
 pip install torch torchvision torchaudio
 ```
+
+### C++ API
+
+PyTorch CPP requires to be built from sources along with dedicated benchmark tool.
+Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark/blob/master/src/cpp_dl_benchmark/pytorch_launcher/README.md#build-pytorch-benchmark) to build binaries.
 
 
 <!-- LINKS -->
