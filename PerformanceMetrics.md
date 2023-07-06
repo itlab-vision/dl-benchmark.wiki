@@ -25,12 +25,14 @@ Due to the fact that the OpenVINO toolkit provides two inference modes, performa
 
 1. **Latency** is a median of execution times.
 1. **Average time of a single pass** is the ratio of the total execution time of all iterations to the number of iterations.
-1. **FPS** is the ratio of the batch size to the latency.
+1. **Batch FPS** is the ratio of the batch size to the latency.
+1. **FPS** is the ratio of the total number of processed images to the total execution time.
 
 For the throughput mode, performance metrics are provided below.
 
 1. **Average time of a single pass** is the ratio of the execution time of all requests sets to the iterations number of the test loop. It is the execution time of a set of simultaneously created requests on the device.
-1. **FPS** is the ratio of the product of the batch size and the iterations number to the execution time of all requests.
+1. **Batch FPS** is the ratio of the product of the batch size and the iterations number to the execution time of all requests.
+1. **FPS** is the ratio of the total number of processed images to the total execution time.
 
 Along with the OpenVINO toolkit, DLI supports inference using Intel Optimization for Caffe and Intel Optimization for TensorFlow. Intel Optimization for Caffe and Intel Optimization for TensorFlow work in only one mode, similar to the latency mode of the OpenVINO toolkit. Therefore, the corresponding performance metrics are valid for these frameworks.
 
