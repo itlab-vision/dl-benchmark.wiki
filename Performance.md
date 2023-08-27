@@ -19,7 +19,7 @@ Performance
         <td>Docker</td>
         <td align=center><a title="">LINK</a></td>
         <td align=center><a title="">XLSX</a></td>
-        <td>Metrics:<br><ul><li>Batch FPS</li></ul>Parameters:<br><ul><li>Default number of threads in the latency mode</li><li>Optimal number of streams in the throughput mode, number of streams equals number of requests</li></ul></td>
+        <td>Python API<br>Metrics:<br><ul><li>Batch FPS</li></ul>Parameters:<br><ul><li>Default number of threads in the latency mode</li><li>Optimal number of streams in the throughput mode, number of streams equals number of requests</li></ul></td>
      </tr>
      <tr>
         <td><b>Intel® Distribution<br>of OpenVINO™ Toolkit</b></td>
@@ -28,7 +28,7 @@ Performance
         <td>Host</td>
         <td align=center><a title="">LINK</a></td>
         <td align=center><a title="">XLSX</a></td>
-        <td>Metrics:<br><ul><li>Batch FPS</li></ul>Parameters:<br><ul><li>Default number of threads in the latency mode</li><li>Optimal number of streams in the throughput mode, number of streams equals number of requests</li></ul></td>
+        <td>Python API<br>Metrics:<br><ul><li>Batch FPS</li></ul>Parameters:<br><ul><li>Default number of threads in the latency mode</li><li>Optimal number of streams in the throughput mode, number of streams equals number of requests</li></ul></td>
      </tr>
      <tr>
         <td><b>Intel® Distribution<br>of OpenVINO™ Toolkit</b></td>
