@@ -1,7 +1,9 @@
 Tests
 -----------------
 
-## Smoke tests
+Smoke tests
+-----------------
+-----------------
 
 The workflow of smoke tests is desribed in [./github/workflows/smoke_test.yml][smoke-workflow].
 This workflow provides installation of requirements and executing smoke tests
