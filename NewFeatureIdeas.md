@@ -10,10 +10,6 @@ New features:
 1. Develop and/or integrate utilities for converting models from one storage format to another one. Providing the ability to convert models between framework formats supported by the benchmarking system DLI, or to the ONNX format.
 1. Extend the set of hardware platforms for regular performance measurements (RaspberryPi 4 8GB) (if we will have access to hardware).
 
-Papers:
-
-1. An overview of frameworks for inferring deep neural network models and comparing their functionality.
-
 
 <!-- LINKS -->
 [OpenCV]: https://opencv.org
