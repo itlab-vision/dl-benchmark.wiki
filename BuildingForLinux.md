@@ -129,7 +129,40 @@ pip install mxnet
 
 ### Python API
 
-[TBD]
+To use OpenCV DNN backend inferring deep models, please, install the `opencv-python` package.
+
+```bash
+pip install opencv-python
+```
+
+To use the OpenVINO Inference Engine backend, please, install `openvino` and `openvino-dev` Python packages
+and build OpenCV from sources. Set `WITH_OPENVINO` option executing `cmake`. The sequence of reqired instructions
+is represented below.
+
+```bash
+OCV_VERSION=4.7.0
+git clone --recurse-submodules https://github.com/opencv/opencv.git  --depth 1 --branch ${OCV_VERSION} --single-branch
+OpenCV_BUILD_DIR=build-opencv
+mkdir $OpenCV_BUILD_DIR
+cd $OpenCV_BUILD_DIR
+cmake -G Ninja \
+  -D CMAKE_INSTALL_PREFIX=install \
+  -D CMAKE_BUILD_TYPE=Release \
+  -D BUILD_EXAMPLES=OFF \
+  -D BUILD_TESTS=OFF \
+  -D BUILD_DOCS=OFF \
+  -D WITH_OPENVINO=ON \
+  -D OPENCV_LIB_INSTALL_PATH=lib \
+  -D OPENCV_CONFIG_INSTALL_PATH=cmake \
+  -D PYTHON3_PACKAGES_PATH=install/python/python3 \
+  ./opencv && ninja && cmake --install .'
+OpenCV_INSTALL_DIR="$OpenCV_BUILD_DIR/install"
+OpenCV_DIR="$OpenCV_INSTALL_DIR/cmake"
+LD_LIBRARY_PATH="$OpenCV_INSTALL_DIR/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+PYTHONPATH="$OpenCV_INSTALL_DIR/python/python3/cv2/python-3.8${PYTHONPATH:+:$PYTHONPATH}"
+```
+
+**Note:** please, set the OpenCV version instead of `4.7.0`.
 
 ### C++ API
 
