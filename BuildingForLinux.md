@@ -135,13 +135,14 @@ To use OpenCV DNN backend inferring deep models, please, install the `opencv-pyt
 pip install opencv-python
 ```
 
-To use the OpenVINO Inference Engine backend, please, install `openvino` and `openvino-dev` Python packages
-and build OpenCV from sources. Set `WITH_OPENVINO` option executing `cmake`. The sequence of reqired instructions
-is represented below.
+To use the OpenVINO Inference Engine backend, please, install the `openvino` and `openvino-dev` Python packages
+and build OpenCV from sources. Set `WITH_OPENVINO` option executing `cmake`. The sequence of required instructions
+is represented below. Don't foget to update environment variables.
 
 ```bash
 OCV_VERSION=4.7.0
-git clone --recurse-submodules https://github.com/opencv/opencv.git  --depth 1 --branch ${OCV_VERSION} --single-branch
+git clone --recurse-submodules https://github.com/opencv/opencv.git \
+          --depth 1 --branch ${OCV_VERSION} --single-branch
 OpenCV_BUILD_DIR=build-opencv
 mkdir $OpenCV_BUILD_DIR
 cd $OpenCV_BUILD_DIR
