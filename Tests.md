@@ -10,7 +10,7 @@ and `requirements_frameworks.txt` placed in the root directory of the repository
 
 If you integrate new inference framework it's required to add the framework Python package
 to the `requirements_frameworks.txt` file and the parameters of the new test into the
-[test/smoke_test/smoke_config.xml][smoke-config] similiar to other frameworks (the set of test
+[test/smoke_test/smoke_config.xml][smoke-config] similiar to other frameworks (the set of the test
 parameters depends on your implementation).
 
 
