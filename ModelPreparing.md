@@ -117,7 +117,7 @@ For more info see [Exporting a PyTorch Model to ONNX Format](https://docs.openvi
 
 ### MXNet
 
-To infer MXNet-models it is required to install GluonCV python package.
+To infer MXNet-models it is required to install GluonCV Python package.
 
 ```bash
 pip install gluoncv[full]
