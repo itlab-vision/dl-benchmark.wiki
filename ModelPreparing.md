@@ -129,8 +129,8 @@ We used TensorFlow, Caffe and ONNX models from the OpenVINO™ Toolkit Open Mode
 
 ### PyTorch
 
-To infer PyTorch-models it is required to install TorchVision python package
-or, please, use models from the OpenVINO™ Toolkit Open Model Zoo.
+To infer PyTorch-models it is required to install the `torchvision` Python package
+or to download models from the OpenVINO™ Toolkit Open Model Zoo.
 
 ```bash
 pip install torchvision
