@@ -17,8 +17,8 @@ Performance
         <td>2022.2</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2022.2.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2022.2.tar.gz">TAR.GZ</a></td>
         <td>Docker</td>
-        <td align=center><a title="">LINK</a></td>
-        <td align=center><a title="">XLSX</a></td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/OpenVINO-2022.2-docker-18.06.2023.html">LINK</a></td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/OpenVINO-2022.2-docker-18.06.2023.xlsx">XLSX</a></td>
         <td>Python API<br>Metrics:<br><ul><li>Batch FPS</li></ul>Parameters:<br><ul><li>Default number of threads in the latency mode</li><li>Optimal number of streams in the throughput mode, number of streams equals number of requests</li></ul></td>
      </tr>
      <tr>
@@ -26,8 +26,8 @@ Performance
         <td>2022.2</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2022.2.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2022.2.tar.gz">TAR.GZ</a></td>
         <td>Host</td>
-        <td align=center><a title="">LINK</a></td>
-        <td align=center><a title="">XLSX</a></td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/OpenVINO-2022.2-host-18.06.2023.html">LINK</a></td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/OpenVINO-2022.2-host-18.06.2023.xlsx">XLSX</a></td>
         <td>Python API<br>Metrics:<br><ul><li>Batch FPS</li></ul>Parameters:<br><ul><li>Default number of threads in the latency mode</li><li>Optimal number of streams in the throughput mode, number of streams equals number of requests</li></ul></td>
      </tr>
      <tr>
