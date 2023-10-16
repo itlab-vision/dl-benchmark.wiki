@@ -20,8 +20,7 @@ Papers and conference papers
    Maslova Z.A., Mukhin I.S., Sidorova A.K., Suchkov V.N.
    Performance analysis methodology of deep neural networks
    inference on the example of an image classification problem //
-   Russian Supercomputing Days (RSD-2023). - 2023. (Accepted,
-   In Russian)
+   Russian Supercomputing Days (RSD-2023). - 2023.
 
 Habr papers
 -----------------
