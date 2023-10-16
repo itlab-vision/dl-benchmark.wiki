@@ -1,8 +1,4 @@
-Tests
------------------
-
 Smoke tests
------------------
 -----------------
 
 The workflow of smoke tests is desribed in [./github/workflows/smoke_test.yml][smoke-workflow].
