@@ -63,6 +63,8 @@ pip install openvino-dev[caffe,mxnet,onnx,pytorch,tensorflow]==2022.1.0
 pip install openvino-dev[tensorflow2]==2022.1.0
 ```
 
+**Note:** please, set the OpenVINO version instead of `2022.1.0`.
+
 ### C++ API
 
 If you would like to infer deep models using the [Intel® Distribution of OpenVINO™ Toolkit][openvino-toolkit] (C++ API), please, [install the OpenVINO toolkit from sources][openvino-buildingforlinux] or [download pre-built package][openvino-download-page] and follow [Benchmark C++ tool build instructions][openvino-benchmark-app-build] to get OpenVINO C++ benchmark app built.
