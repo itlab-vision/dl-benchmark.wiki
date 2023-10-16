@@ -69,6 +69,7 @@ follow instructions.
             <Layout></Layout>
             <Mean></Mean>
             <InputScale></InputScale>
+            <ChangePreprocessOptions></ChangePreprocessOptions>
        </FrameworkDependent>
      </Test>
    </Tests>
