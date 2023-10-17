@@ -31,7 +31,7 @@ Making a good pull request
 Testing and merging pull requests
 -----------------
 
-1. Please, try to implement smoke tests for implemented feature or bug fix. Short information
+1. Please, try to implement smoke tests for the implemented feature or bug fix. Short information
    is represented [here][dli-wiki-tests].
 1. Check correctness of coding style. Please, follow our [Coding Style Guide][coding-guide].
 
