@@ -3,20 +3,19 @@ Manual
 
 ## Introduction
 
-Данное руководство содержит подробное описание процедуры запуска основного сценария работы системы бенчмаркинга DLI
-на удаленных вычислительных узлах в Docker-контейнерах.
-В примере для вывода глубоких моделей используется Intel Dstribution of OpenVINO toolkit 2022.1.
-Отметим, что данная инструкция справедлива и для остальных поддерживаемых фреймворков.
+This guide contains a detailed description of the procedure for launching
+the main scenario of the DLI benchmarking system on remote computing nodes
+in Docker containers. The example uses Intel Distribution of OpenVINO toolkit 2022.1
+to infer deep models. Note that these instructions are also valid for other
+supported frameworks.
 
 ## Deployment
 
-Настоящий раздел содержит пошаговое описание процедуры развертывания системы DLI на
-удаленных вычислительных узлах с использованием модуля развертывания `deployment`, входящего в состав системы.
-На данный момент система DLI поддерживает два режима запуска экспериментов: эксперименты будут запущены
-непосредственно в текущем окружении или в соответствующем docker-контейнере.
-Если система уже развернута, данный этап можно пропустить.
-
-Процедура развертывания предполагает выполнение следующих действий.
+This section contains a step-by-step description of the procedure for deploying
+a DLI system on remote computing nodes using the `deployment` module included
+in the system. At the moment, the DLI system supports two modes for launching experiments:
+experiments will be launched directly in the current environment or in the corresponding
+Docker container. If the system has already been deployed, you can skip this step.
 
 ### Deployment in the current environment
 
