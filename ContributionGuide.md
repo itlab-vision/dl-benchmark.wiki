@@ -12,7 +12,14 @@ Before you start contributing you should
 "Fork & Pull Request model" for code contribution
 -----------------
 
-[TBD]
+1. Install Git client (for example, [Git SCM][git-scm], [GitHub Desktop][github-desktop]).
+1. Register at GitHub. Create your fork of [DLI repository][dli-repo].
+1. Choose a task for yourself. It could be a bugfix or some new feature.
+1. Clone your fork to your computer.
+1. Create a new branch (with a meaningful name) from the base branch you chose.
+1. Modify/add the code following our [Coding Style_Guide][coding-guide].
+1. When you are done, push your branch to your GitHub fork; then create a pull request
+   from your branch to the base branch. See [GitHub Guide][pr-github-guide] for details.
 
 Making a good pull request
 -----------------
@@ -28,3 +35,8 @@ Testing and merging pull requests
 <!-- LINKS -->
 [dli-issues]: https://github.com/itlab-vision/dl-benchmark/issues
 [dli-discussions]: https://github.com/itlab-vision/dl-benchmark/discussions
+[git-scm]: https://git-scm.com
+[github-desktop]: https://desktop.github.com
+[dli-repo]: https://github.com/itlab-vision/dl-benchmark
+[coding-guide]: https://github.com/itlab-vision/dl-benchmark/wiki/CodingStyleGuide
+[pr-github-guide]: https://help.github.com/articles/using-pull-requests
