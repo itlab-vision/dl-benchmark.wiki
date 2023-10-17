@@ -24,13 +24,15 @@ Before you start contributing you should
 Making a good pull request
 -----------------
 
-[TBD]
+1. Provide green smoke tests.
+1. Provide green coding style checks.
+1. Get approval from two maintainers or admins.
 
 Testing and merging pull requests
 -----------------
 
 1. Please, try to implement smoke tests for implemented feature or bug fix. Short information
-is represented [here][dli-wiki-tests].
+   is represented [here][dli-wiki-tests].
 1. Check correctness of coding style. Please, follow our [Coding Style Guide][coding-guide].
 
 
