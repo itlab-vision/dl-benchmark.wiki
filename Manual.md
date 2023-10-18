@@ -117,12 +117,12 @@ computing node. After that, the DLI system will be deployed on each machine in t
 
 ## Preparing a configuration file for the benchmark
 
-Для каждого узла можно создать свой конфигурационный файл для запуска экспериментов производительности.
-Это удобно, когда на одном из них, например, нет GPU (Xeon), и соответственно на такой машине есть смысл запускать
-эксперименты только на CPU. Создадим конфигурационные файлы, используя [руководство][config]. Для примера запустим
-эксперимент для классической модели `alexnet` в latency-режиме на всех трех машинах.
-Отметим, что для валидации производительности моделей используется отдельный закрытый репозиторий с данными `itlab-vision-dl-benchmark-data`,
-клонирование которого происходит в процессе развертывания системы в директорию `/tmp`.
+For each node, you can create your own configuration file to run performance experiments.
+Let's create configuration files using the [guide][config]. As an example, let’s run an experiment
+for the classic AlexNet model in the latency mode on all three computing nodes. Note that
+to validate the performance of models, a separate private data repository
+`itlab-vision-dl-benchmark-data` is used, which is cloned during the system deployment
+process into the `/tmp` directory.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -153,7 +153,6 @@ computing node. After that, the DLI system will be deployed on each machine in t
             <AsyncRequestCount></AsyncRequestCount>
             <ThreadCount></ThreadCount>
             <StreamCount></StreamCount>
-            <!-- The following options may be missing -->
             <Frontend></Frontend>
             <InputShape></InputShape>
             <Layout></Layout>
@@ -164,11 +163,11 @@ computing node. After that, the DLI system will be deployed on each machine in t
 </Tests>
 ```
 
-Заметим, что в конфигурационных файлах пути прописываются относительно Docker-контейнера в случае развертывания системы
-в Docker-окружении и относительно текущего окружения в случае развертывания непосредственно на текущей машине.
-Конфигурационные файлы предварительно копируются на FTP-сервер, в процессе развертывания системы скрипт
-копирует конфигурации тестов на соответствующие удаленные машины.
-Для определенности в примере на FTP-сервере конфигурационные файлы сохраняются по адресу `/home/itmm/ftp/remote`.
+Note that paths in the configuration files are relative to the Docker container, if the system
+is deployed in a Docker environment, and relative to the current environment, if deployed
+directly on the current machine. Configuration files are first copied to an FTP server;
+during system deployment, the script copies test configurations to the corresponding remote
+machines. In the example configuration files on the FTP server are stored at `/home/itmm/ftp/remote`.
 
 ```bash
 scp benchmark_config_i3.xml itmm@10.0.32.15:/home/itmm/ftp/remote
