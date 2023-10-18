@@ -177,11 +177,13 @@ scp benchmark_config_tower.xml itmm@10.0.32.15:/home/itmm/ftp/remote
 
 ## Preparing a configuration file for the accuracy checker
 
-Аналогично создаем конфигурационные файлы для модуля проверки качества работы глубоких моделей.
-В качестве примера возьмем ту же модель `alexnet`, что и для системы бенчмаркинга. Заметим, что
-путь до модели указывается относительно окружения Docker-контейнера в случае развертывания системы
-в Docker-окружении и относительно текущего окружения в случае развертывания непосредственно на текущей машине,
-а путь до конфигурационного файла для инструмента проверки качества модели всегда описывается относительно хост-машины.
+Similarly, we create configuration files for the module of checking the accuracy of deep models.
+As an example, let's take the same AlexNet model as for the benchmarking subsystem. Note that
+the path to the model is specified relative to the environment of the Docker container
+in the case of deploying the system in a Docker environment and relative to the current
+environment in the case of deployment directly on the current computing node. The path
+to the configuration file for the accuracy checker is always described relative to the host
+machine.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -203,9 +205,10 @@ scp benchmark_config_tower.xml itmm@10.0.32.15:/home/itmm/ftp/remote
 </Tests>
 ```
 
-Конфигурационный файл копируется на FTP-сервер, впоследствии скрипт развертывания перенесет
-конфигурации тестов на соответствующие удаленные машины. Допустим, что в текущем примере
-конфигурационные файлы на FTP-сервере сохраняются по адресу `/home/itmm/ftp/remote`.
+The configuration file is copied to the FTP server, and the deployment script
+will subsequently transfer the test configurations to the corresponding remote
+computing nodes. Let's say that in the current example, the configuration files
+on the FTP server are saved at `/home/itmm/ftp/remote`.
 
 ```bash
 scp accuracy_checker_config_i3.xml itmm@10.0.32.15:/home/itmm/ftp/remote
@@ -215,12 +218,14 @@ scp accuracy_checker_config_tower.xml itmm@10.0.32.15:/home/itmm/ftp/remote
 
 ## Remote start of experiments
 
-Удаленный запуск экспериментов включает следующую последовательность действий.
+To execute experiments remotely, please, follow, the described instructions.
 
-1. Подготовить конфигурационный файл `config.xml` для модуля удаленного запуска экспериментов, используя [руководство][config],
-и сохранить его на FTP-сервере по адресу `/home/itmm/ftp/remote/`. Пример ниже представлен для случая, когда система развернута
-в Docker-контейнерах. В случае развертывания системы DLI непосредственно на хост-машинах необходимо везде заменить
-значение тэга `<Executor>docker_container</Executor>` на `<Executor>host_machine</Executor>`.
+1. Prepare the configuration file `config.xml` for the remote experiment start using
+   [the manual][config], and save it on the FTP server at `/home/itmm/ftp/remote/`.
+   The example below is presented for the case when the system is deployed in Docker containers.
+   If you deploy the DLI system directly on comtational nodes, you should replace the value
+   of the `<Executor>docker_container</Executor>` tag with `<Executor>host_machine</Executor>`
+   everywhere.
 
    ```xml
    <?xml version="1.0" encoding="utf-8" ?>
@@ -291,14 +296,17 @@ scp accuracy_checker_config_tower.xml itmm@10.0.32.15:/home/itmm/ftp/remote
    </Computers>
    ```
 
-2. Запустить эксперименты удаленно. Для этого необходимо воспользоваться утилитой `screen` для Linux, которая позволяет создавать фоновые процессы. В результате ее использования можно запустить скрипт с массовыми экспериментами, а после выключить терминал.
+1. Execute experiments remotely. Please, use the `screen` utility for Linux, which allows
+   you to create background processes. As a result, you can run a script with experiments,
+   and then turn off the terminal.
 
    ```bash
    screen -S validation
    ```
 
-   В результате выполнения указанной команды создается новое окно `validation`, в котором можно выполнить удаленный запуск.
-   Теперь для запуска необходимо прописать следующую команду на FTP-сервере:
+   Executing the command specified above, a new `validation` window is created,
+   in which you can run experiments remotely. To start benchmark you need to enter
+   the following command on the FTP server:
 
    ```bash
     python3 remote_start.py -c /home/itmm/ftp/remote/config.xml \
@@ -308,10 +316,11 @@ scp accuracy_checker_config_tower.xml itmm@10.0.32.15:/home/itmm/ftp/remote
                             --ftp_dir /home/itmm/ftp/results
    ```
 
-   Таким образом, скрипт пройдется по всем описанным машинам из конфигурационного файла `/home/itmm/ftp/remote/config.xml`,
-   скопирует соответствующие конфигурационные файлы с описанием экспериментов и запустит их.
-   Для перехода из данной сессии необходимо нажать следующие клавиши: `CTRL + A + D`. Чтобы вернуться к нашей сессии
-   с запуском экспериментов и узнать статус, необходимо прописать следующую команду:
+   Thus, the script will go through all the described computing nodes from
+   the configuration file `/home/itmm/ftp/remote/config.xml`, copy the corresponding
+   configuration files with descriptions of the experiments and run them. To exit
+   this session, you must press the following keys: `CTRL + A + D`. To return to our
+   session with benchmark and find out the status, you need to enter the following command:
    
    ```bash
    screen -R validation
@@ -319,7 +328,8 @@ scp accuracy_checker_config_tower.xml itmm@10.0.32.15:/home/itmm/ftp/remote
 
 ## Results
 
-По окончании работы в screen-сессии `validation` должны выводиться следующие строки:
+At the end of experiments, the `validation` screen session should display
+the following lines:
 
 ```bash
 [ INFO ] Ended process on Linux with id 0
@@ -327,10 +337,12 @@ scp accuracy_checker_config_tower.xml itmm@10.0.32.15:/home/itmm/ftp/remote
 [ INFO ] Ended process on Linux with id 0
 ```
 
-По завершении экспериментов на FTP-сервере в директории `/home/itmm/ftp/results`
-будут храниться csv-таблицы с результатами экспериментов оценки производительности глубоких моделей и
-проверки качества их работы с каждого удаленного узла, а также обобщенные таблицы `benchmark_results.csv` и `accuracy_checker_results.csv`.
-Данные файлы можно скачать на локальную машину и сконвертировать в HTML- и/или XSLX-формат, с помощью следующих команд.
+Upon completion of the experiments, csv tables with the results of experiments
+assessing the performance of deep models and checking their accuracy from each remote node,
+as well as generalized tables `benchmark_results.csv` will be stored on the FTP server
+in the directory `/home/itmm/ftp/results` and `accuracy_checker_results.csv`.
+These files can be downloaded to your local machine and converted to HTML and/or XSLX formats
+using the following commands.
 
 ```bash
 scp itmm@10.0.16.125:/home/itmm/ftp/results/benchmark_results.csv /tmp
