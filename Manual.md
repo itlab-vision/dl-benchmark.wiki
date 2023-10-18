@@ -58,12 +58,13 @@ computing node. After that, the DLI system will be deployed on each machine in t
    with models and `/mnt/datasets` is a directory with datasets for executing a module for assessing
    the quality of models.
 
-3. Подготовить конфигурационный файл для модуля удаленного развертывания системы.
-В текущем эксперименте предполагается наличие трех вычислительных узлов.
-Для каждого узла имеется IP-адрес (тег `IP`), логин и пароль для доступа к узлу (теги `Login` и `Password`), ОС (тег `OS`),
-название рабочей директории с исходными кодами системы бенчмаркинга DLI (тег `DownloadFolder`) и
-пути до расшаренных директорий с тестовыми наборами данных и моделями (теги `DatasetFolder` и `ModelFolder`).
-Пример заполненного конфигурационного файла представлен ниже.
+1. Prepare a configuration file for the remote system deployment module. The current
+   experiment assumes three computing nodes. For each node there is an IP address (tag `IP`),
+   login and password to access the node (tags `Login` and `Password`), OS (tag `OS`),
+   the name of the working directory with the sources of the DLI benchmarking system
+   (tag `DownloadFolder`) and the path to the shared directories with test data sets
+   and models (tags `DatasetFolder` and `ModelFolder`). An example of a completed
+   configuration file is presented below.
 
    ```xml
    <?xml version="1.0" encoding="utf-8" ?>
@@ -98,7 +99,7 @@ computing node. After that, the DLI system will be deployed on each machine in t
    </Computers>
    ```
 
-4. Запустить модуль автоматического развертывания системы, используя [руководство][config].
+1. Execute the deployment module of the DLI benchmarking system using [manual][config].
 
    ```bash
    python3 deploy.py -s 10.0.32.15 -l itmm -p itmm \
@@ -109,9 +110,10 @@ computing node. After that, the DLI system will be deployed on each machine in t
                      --project_folder /home/itmm/validation/dl-benchmark
    ```
 
-   Скрипт копирует архив с Docker-образом на FTP-сервер (в данном примере IP-адрес FTP-сервера - 10.0.32.15,
-   после чего уже с FTP-сервера скрипт копирует его на все удаленные узлы,
-   описанные в соответствующем конфигурационном файле, а после развертывает их.
+   The script copies the archive with the Docker image to the FTP server (in this example,
+   the IP address of the FTP server is 10.0.32.15, after which the script copies
+   it from the FTP server to all remote nodes described in the corresponding configuration
+   file, and then deploys their.
 
 ## Preparing a configuration file for the benchmark
 
