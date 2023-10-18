@@ -19,31 +19,31 @@ Docker container. If the system has already been deployed, you can skip this ste
 
 ### Deployment in the current environment
 
-Вручную развернуть окружение на вычислительных узлах. Для этого необходимо
-пошагово выполнить команды из соответствующих Docker-файлов, которые хранятся в директории [docker][docker],
-на каждом вычислительном узле. После чего, на каждой машине будет развернута система DLI в текущем окружении.
-
+Manually deploy the environment on computing nodes. You should follow and step-by-step execute commands
+from the corresponding Docker files, which are stored in the [docker][docker] directory, on each
+computing node. After that, the DLI system will be deployed on each machine in the current environment.
 
 ### Deployment in docker containers
 
-1. Подготовить Docker-образ системы, который будет удаленно развернут на вычислительных узлах.
-Для этого необходимо перейти в директорию с Docker-файлами и собрать необходимый образ,
-используя инструкцию, которая находится в соответствующей директории [docker][docker] и
-указав все необходимые переменные `ARG` из соответствующего Docker-файла.
-Сохранить образ в архив, который будет скопирован на необходимые удаленные узлы.
+1. Prepare a Docker image of the system, which will be remotely deployed on computing nodes.
+   To do this, you need to go to the directory with the Docker files and build the required image,
+   using the instructions that are located in the corresponding [docker][docker] directory
+   and specifying all the necessary `ARG` variables from the corresponding Docker file.
+   Save the image to an archive, which will be copied to the required remote nodes.
 
    ```bash
    docker build -t openvino:2022.1 --build-arg DATASET_DOWNLOAD_LINK=<path>
    docker save openvino:2022.1 > openvino_2022.1.tar
    ```
 
-2. Подготовить удаленные вычислительные узлы для запуска массовых экспериментов.
-Для удобства предположим, что на каждой машине с пользователем `itmm` создается директория `/home/itmm/validation`,
-в которой содержатся все необходимые файлы для работы: репозиторий системы [DLI][dli] и репозиторий [OpenVINO™ Toolkit - Open Model Zoo][omz].
-Помимо клонирования репозиториев в директории следует создать отдельную папку `results`,
-в которой в будущем будут хранится файлы с результатами экспериментов.
-Кроме того, необходимо заранее на удаленных машинах примонтировать расшаренные директории с моделями и наборами данных.
-Это можно сделать с помощью следующих команд:
+1. Prepare computing nodes for executing experiments. For convenience,
+   we assume that on each machine with the user `itmm` a directory `/home/itmm/validation`
+   is created, which contains all the necessary files for work: the system repository
+   [DLI][dli] and the repository [OpenVINO™ Toolkit - Open Model Zoo][omz]. In addition
+   to cloning repositories in the directory, you should create a separate `results` folder,
+   in which files with the results of experiments will be stored in the future. In addition,
+   it is required to mount shared directories with models and datasets on remote machines in advance.
+   This can be done using the following commands:
 
    ```bash
    cd ~
@@ -54,7 +54,9 @@ Docker container. If the system has already been deployed, you can skip this ste
    sudo mount -t cifs -o username=itmm,password=itmm //10.0.32.14/linuxshare /mnt
    ```
 
-   Далее считаем, что по адресу `/mnt` содержатся новые директории: `/mnt/models/` - директория с моделями и  `/mnt/datasets` - директория с наборами данных для запуска модуля оценки качества работы моделей.
+   Futher, we assume that the address `/mnt` contains new directories: `/mnt/models/` is a directory
+   with models and `/mnt/datasets` is a directory with datasets for executing a module for assessing
+   the quality of models.
 
 3. Подготовить конфигурационный файл для модуля удаленного развертывания системы.
 В текущем эксперименте предполагается наличие трех вычислительных узлов.
