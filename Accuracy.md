@@ -14,9 +14,9 @@ Accuracy
      <tr>
         <td><b>Intel® Distribution of OpenVINO™ Toolkit</b></td>
         <td>2022.3</td>
-        <td align=center><a title=""">ZIP</a><br><a title="">TAR.GZ</a></td>
-        <td><a title="">HTML</a></td>
-        <td><a title="">XLSX</a></td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2022.3.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2022.3.tar.gz">TAR.GZ</a></td>
+        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/OpenVINO-2022.3-public_models-19-10-2023.html">HTML</a></td>
+        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/OpenVINO-2022.3-public_models-19-10-2023.xlsx">XLSX</a></td>
         <td align=center>&mdash;</td>
      </tr>
      <tr>
