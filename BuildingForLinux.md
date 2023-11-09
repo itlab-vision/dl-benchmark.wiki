@@ -74,6 +74,12 @@ If you would like to infer deep models using the [Intel® Distribution of OpenVI
 If you prefer [Intel® Optimization for Caffe][intel-caffe] to infer deep neural networks, please, install [Miniconda][miniconda] or [Anaconda][anaconda] and corresponding package `intel-caffe`.
 
 ```bash
+conda install -c intel caffe
+```
+
+**Note:** to use BLVC Caffe, please, install the correspoding package `caffe`.
+
+```bash
 conda install caffe
 ```
 
