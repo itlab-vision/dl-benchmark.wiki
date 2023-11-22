@@ -7,7 +7,7 @@ Before you start contributing you should
   that there isn't someone working on it. In the latter case you might provide
   support or suggestion in the issue or in the linked pull request.
 - If you have a question about the software, then you should open up a question
-  at the [disscution page][dli-discussions].
+  at the [discussion page][dli-discussions].
 
 "Fork & Pull Request model" for code contribution
 -----------------
