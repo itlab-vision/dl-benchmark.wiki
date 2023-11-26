@@ -51,8 +51,8 @@ Datasets:
 Checked models for supported frameworks:
 
 - Checked models inferring by Intel® Distribution of OpenVINO™ toolkit ([public models][openvino-public-models], [Intel models][openvino-intel-models])
-- [Checked models][caffe-models] inferring by Intel® Optimization for Caffe
-- [Checked models][tensorflow-models] inferring by Intel® Optimizations for TensorFlow
+- [Checked models][caffe-models] inferring by Caffe
+- [Checked models][tensorflow-models] inferring by TensorFlow
 - [Checked models][tensorflowlite-models] inferring by TensorFlow Lite
 - [Checked models][onnxruntime-models] inferring by ONNX Runtime
 - [Checked models][mxnet-models] inferring by MXNet (Gluon API)
