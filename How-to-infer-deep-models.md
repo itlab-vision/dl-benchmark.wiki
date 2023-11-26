@@ -1,0 +1,1 @@
+Here we represent typical command lines to execute inference using supported frameworks.
