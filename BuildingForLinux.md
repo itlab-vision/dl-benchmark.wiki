@@ -7,13 +7,14 @@ This manual is for Ubuntu 20.04, for other OS it may be different.
 DLI supports several inference frameworks:
 
 - [Intel® Distribution of OpenVINO™ Toolkit][openvino-toolkit] (C++ and Python APIs).
-- [Intel® Optimization for Caffe][intel-caffe] (Python API).
-- [Intel® Optimizations for TensorFlow][intel-tensorflow] (Python API).
+- [Caffe][caffe] (Python API).
+- [TensorFlow][tensorflow] (Python API).
 - [TensorFlow Lite][tensorflow-lite] (C++ and Python APIs).
 - [ONNX Runtime][onnx-runtime] (C++ and Python APIs).
 - [MXNet][mxnet] (Python Gluon API).
 - [OpenCV DNN][opencv-dnn] (C++ and Python APIs).
 - [PyTorch][pytorch] (C++ and Python APIs).
+- [Apache TVM][tvm] (Python API).
 
 
 ## Common pre-requisites
@@ -69,26 +70,22 @@ pip install openvino-dev[tensorflow2]==2022.1.0
 
 If you would like to infer deep models using the [Intel® Distribution of OpenVINO™ Toolkit][openvino-toolkit] (C++ API), please, [install the OpenVINO toolkit from sources][openvino-buildingforlinux] or [download pre-built package][openvino-download-page] and follow [Benchmark C++ tool build instructions][openvino-benchmark-app-build] to get OpenVINO C++ benchmark app built.
 
-## Intel-caffe pre-requisites
+## Сaffe pre-requisites
 
-If you prefer [Intel® Optimization for Caffe][intel-caffe] to infer deep neural networks, please, install [Miniconda][miniconda] or [Anaconda][anaconda] and corresponding package `intel-caffe`.
-
-```bash
-conda install -c intel caffe
-```
-
-**Note:** to use BLVC Caffe, please, install the correspoding package `caffe`.
+If you prefer [Caffe][caffe] to infer deep neural networks, please, install [Miniconda][miniconda] or [Anaconda][anaconda] and corresponding package `caffe`.
 
 ```bash
 conda install caffe
 ```
 
-## Intel-tensorflow pre-requisites
+**Note:** Caffe requires Python <=3.7.
 
-If you would like to infer deep models using the [Intel® Optimization for TensorFlow][intel-tensorflow], please, install package `intel-tensorflow` using `pip`.
+## TensorFlow pre-requisites
+
+If you would like to infer deep models using the [TensorFlow][tensorflow], please, install package `intel-tensorflow` using `pip`.
 
 ```bash
-pip install intel-tensorflow
+pip install tensorflow
 ```
 
 ## TensorFlow lite pre-requisites
@@ -191,13 +188,30 @@ pip install torch torchvision torchaudio
 PyTorch CPP requires to be built from sources along with dedicated benchmark tool.
 Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark/blob/master/src/cpp_dl_benchmark/pytorch_launcher/README.md#build-pytorch-benchmark) to build binaries.
 
+## Apache TVM pre-requisites
+
+### Python API
+
+To infer deep learning models using Apache TVM, please, install the following package:
+
+```bash
+pip install apache-tvm
+```
+
+**Notes**:
+
+1. If you would like to infer Caffe, MXNet, PyTorch, TensorFlow Lite or ONNX models directly or convert
+   these to the TVM format, please, install the corresponding framework.
+1. If you would like to infer TensorFlow models, please, convert these models to the ONNX format using
+   [tf2onns][tensorflow-onnx] according to the recommendations of Apache TVM developers.
+
 
 <!-- LINKS -->
 [openvino-toolkit]: https://software.intel.com/en-us/openvino-toolkit
 [openvino-benchmark-app-build]: https://github.com/openvinotoolkit/openvino/tree/master/samples/cpp/benchmark_app
 [openvino-download-page]: https://storage.openvinotoolkit.org/repositories/openvino/packages
-[intel-caffe]: https://github.com/intel/caffe
-[intel-tensorflow]: https://www.intel.com/content/www/us/en/developer/articles/guide/optimization-for-tensorflow-installation-guide.html
+[caffe]: https://caffe.berkeleyvision.org
+[tensorflow]: https://www.tensorflow.org
 [miniconda]: https://conda.io/miniconda.html
 [anaconda]: https://www.anaconda.com/download
 [openvino-buildingforlinux]: https://github.com/openvinotoolkit/openvino/wiki/BuildingForLinux
@@ -206,3 +220,5 @@ Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark
 [mxnet]: https://mxnet.apache.org/versions/1.9.1
 [opencv-dnn]: https://docs.opencv.org/4.7.0/d2/d58/tutorial_table_of_content_dnn.html
 [pytorch]: https://pytorch.org
+[tvm]: https://tvm.apache.org
+[tensorflow-onnx]: https://github.com/onnx/tensorflow-onnx
