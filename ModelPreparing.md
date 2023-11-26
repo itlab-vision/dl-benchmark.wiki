@@ -136,6 +136,9 @@ or to download models from the OpenVINO™ Toolkit Open Model Zoo.
 pip install torchvision
 ```
 
+### Apache TVM
+
+We used Caffe, TensorFlow, PyTorch and ONNX models from the OpenVINO™ Toolkit Open Model Zoo.
 
 <!-- LINKS -->
 [tf-hub]: https://tfhub.dev
