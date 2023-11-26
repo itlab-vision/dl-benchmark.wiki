@@ -20,6 +20,10 @@ How to deploy and run
 - [Quick startup guide](QuickStartupGuide)
 - [Step-by-step manual (from deployment to inference performance and deep model accuracy)](Manual)
 
+How to infer deep models
+-----------------
+- [Examples of command lines]()
+
 Developer documentation
 -----------------
 
