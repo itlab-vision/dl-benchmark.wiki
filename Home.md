@@ -22,7 +22,7 @@ How to deploy and run
 
 How to infer deep models
 -----------------
-- [Examples of command lines]()
+- [Examples of command lines](InferenceCommandLines)
 
 Developer documentation
 -----------------
