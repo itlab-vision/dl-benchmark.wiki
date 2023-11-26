@@ -88,7 +88,7 @@ If you would like to infer deep models using the [TensorFlow][tensorflow], pleas
 pip install tensorflow
 ```
 
-## TensorFlow lite pre-requisites
+## TensorFlow Lite pre-requisites
 
 ### Python API
 
@@ -201,7 +201,7 @@ pip install apache-tvm
 **Notes**:
 
 1. If you would like to infer Caffe, MXNet, PyTorch, TensorFlow Lite or ONNX models directly or convert
-   these to the TVM format, please, install the corresponding framework.
+   these models to the TVM format, please, install the corresponding framework.
 1. If you would like to infer TensorFlow models, please, convert these models to the ONNX format using
    [tf2onns][tensorflow-onnx] according to the recommendations of Apache TVM developers.
 
