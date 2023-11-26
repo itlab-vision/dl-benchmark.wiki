@@ -17,6 +17,7 @@ Performance
         <td>1.9.1</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/mxnet-1.9.1.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/mxnet-1.9.1.tar.gz">TAR.GZ</a></td>
         <td>Host</td>
+        <td align=center>-</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/MXNet-1.9.1-host-09.11.2023.xlsx">XLSX</a></td>
         <td>Python API<br>Metrics:<br><ul><li>FPS</li></ul></td>
      </tr>
@@ -25,6 +26,7 @@ Performance
         <td>1.9.1</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/mxnet-1.9.1.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/mxnet-1.9.1.tar.gz">TAR.GZ</a></td>
         <td>Docker</td>
+        <td align=center>-</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/MXNet-1.9.1-docker-09.11.2023.xlsx">XLSX</a></td>
         <td>Python API<br>Metrics:<br><ul><li>FPS</li></ul></td>
      </tr>
@@ -33,6 +35,7 @@ Performance
         <td>1.14.0</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/onnx-1.14.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/onnx-1.14.tar.gz">TAR.GZ</a></td>
         <td>Host</td>
+        <td align=center>-</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/onnxruntime-python-1.14.0-host-30-10-2023.xlsx">XLSX</a></td>
         <td>Python API<br>Metrics:<br><ul><li>FPS</li></ul></td>
      </tr>
@@ -41,6 +44,7 @@ Performance
         <td>1.14.0</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/onnx-1.14.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/onnx-1.14.tar.gz">TAR.GZ</a></td>
         <td>Docker</td>
+        <td align=center>-</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/onnxruntime-python-1.14.0-docker-30-10-2023.xlsx">XLSX</a></td>
         <td>Python API<br>Metrics:<br><ul><li>FPS</li></ul></td>
      </tr>
