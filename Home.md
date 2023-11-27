@@ -58,7 +58,6 @@ Checked models for supported frameworks:
 - [Checked models][mxnet-models] inferring by MXNet (Gluon API)
 - [Checked models][opencv-dnn-models] inferring by OpenCV DNN
 - [Checked models][pytorch-models] inferring by PyTorch
-- [Checked models][tflite-models] inferring by TensorFlow Lite
 - [Checked models][tvm-models] inferring by Apache TVM
 
 Parameters:
@@ -93,5 +92,4 @@ Results:
 [opencv-dnn-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_opencv.md
 [onnxruntime-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_onnxruntime.md
 [pytorch-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_pytorch.md
-[tflite-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/tflite_models_checklist.md
-[tvm-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/tvm_models_checklist.md
+[tvm-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tvm.md
