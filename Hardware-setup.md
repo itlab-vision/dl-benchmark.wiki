@@ -91,6 +91,8 @@
 # Create and run Jenkins pipeline
 
 1. Open Jenkins webpage in browser: `<machine_ip>:8080`
+    - In the main window, on the left there is a field with settings where you can configure the behavior of Jenkins or create new tasks. In the central part of the window there is a list of currently existing tasks.
+
 
 1. Click button "Create Item"; in appeared window choose item "Pipeline"
 
