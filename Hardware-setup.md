@@ -92,6 +92,6 @@
 
 1. Open Jenkins webpage in browser: `<machine_ip>:8080`
 
-1. Click button "Create Item", in opened window choose item "Pipeline"
+1. Click button "Create Item"; in appeared window choose item "Pipeline"
 
 1. Window with additional parameters appears; use default parameters for checkboxes, add GitHub repo path to "Project url" textbox, add source code from [src/deployment/jenkins/jenkins_pipeline.groovy](https://github.com/itlab-vision/dl-benchmark/pull/439/files#diff-38edca7811b8380008d2624ca2a30dbc0787b936e6c076cabac337dd50f19879) file to "Pipeline script" textbox and insert your credentials, click "Apply".
