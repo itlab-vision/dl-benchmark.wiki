@@ -15,7 +15,7 @@ How to build
 How to deploy and run
 -----------------
 
-- [Hardware setup](HardwareSetup)
+- [Hardware setup](Hardware-setup)
 - [Model preparing](ModelPreparing)
 - [Quick deployment guide](QuickDeploymentGuide)
 - [Quick startup guide](QuickStartupGuide)
