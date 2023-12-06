@@ -74,5 +74,24 @@
 1. In Jenkins settings set the maximum number of concurrent jobs to 1
 
 1. In Jenkins settings install additional plugins: 
+    - Github Branch Source
+    - Gradle
+    - Pipeline
+    - Pipeline: Stage View
     - SSH Build Agents
     - SSH Pipeline Steps
+    - Timestamper
+
+1. After installation and start of Jenkins connect to Jenkins docker using the command `docker attach` and install Python
+    - `docker attach dli-jenkins`
+    - `sudo apt install python3 python3-pip`
+
+1. Disconnect from docker image using the hotkeys Ctrl+P and Ctrl+Q
+
+# Create and run Jenkins pipeline
+
+1. Open Jenkins webpage in browser: `<machine_ip>:8080`
+
+1. Click button "Create Item", in opened window choose item "Pipeline"
+
+1. Window with additional parameters appears; use default parameters for checkboxes, add GitHub repo path to "Project url" textbox, add source code from [src/deployment/jenkins/jenkins_pipeline.groovy](https://github.com/itlab-vision/dl-benchmark/pull/439/files#diff-38edca7811b8380008d2624ca2a30dbc0787b936e6c076cabac337dd50f19879) file to "Pipeline script" textbox and insert your credentials, click "Apply".
