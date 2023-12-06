@@ -96,3 +96,6 @@
 1. Running a DLI benchmark is a complex, multi-step task for which the type "Pipeline" is suitable. If you click on the “Create Item” button, a graphical window will appear to create a new task. In our workload case, the best fit is the Pipeline option with all the default parameters, and we can think of the task as a set of individual steps. In this case, it is possible to sequentially complete the stages and the time of their work. To be specific, create a task called dl-benchmark_benchmarking and finish its setup.
 
 1. Window with additional parameters appears; use default parameters for checkboxes, add GitHub repo path to "Project url" textbox, add source code from [src/deployment/jenkins/jenkins_pipeline.groovy](https://github.com/itlab-vision/dl-benchmark/pull/439/files#diff-38edca7811b8380008d2624ca2a30dbc0787b936e6c076cabac337dd50f19879) file to "Pipeline script" textbox and insert your credentials, click "Apply".
+
+1. Click on the "dl-benchmark_benchmarking" task item, the window for this task will appear.
+
