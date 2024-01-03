@@ -203,7 +203,7 @@ pip install apache-tvm
 1. If you would like to infer Caffe, MXNet, PyTorch, TensorFlow Lite or ONNX models directly or convert
    these models to the TVM format, please, install the corresponding framework.
 1. If you would like to infer TensorFlow models, please, convert these models to the ONNX format using
-   [tf2onns][tensorflow-onnx] according to the recommendations of Apache TVM developers.
+   [tf2onnx][tensorflow-onnx] according to the recommendations of Apache TVM developers.
 
 
 <!-- LINKS -->
