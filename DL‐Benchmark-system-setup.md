@@ -1,4 +1,4 @@
-# Setup OS (Ubuntu 20.04 LTS)
+# Setup OS (Ubuntu 22.04 LTS)
 
 1. Create root password.
 
@@ -11,7 +11,6 @@
    ```bash
    sudo apt-get update
    sudo apt-get upgrade
-   sudo ubuntu-drivers autoinstall
    sudo reboot
    ```
 
