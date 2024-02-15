@@ -109,6 +109,17 @@ python inference_pytorch.py --model_name resnet50 --weights ./public/resnet-50-p
                             --input_scale [58.395,57.12,57.375]
 ```
 
+RKNN: examples of inference command lines
+-----------------
+
+Infer models stored in the rknn-format:
+
+```bash
+python inference_rknn.py -bch rknn_benchmark -m ghostfacenet_arcface.rknn \
+                         -i wider_face -d NPU \
+                         --shape [1,112,112,3] --layout [NHWC] --dtype [U8]
+```
+
 Apache TVM: examples of inference command lines
 -----------------
 
