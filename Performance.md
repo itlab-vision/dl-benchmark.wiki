@@ -13,6 +13,24 @@ Performance
         <th>Comments</th>
      </tr>
      <tr>
+        <td><b>TVM</b></td>
+        <td>0.14.dev264</td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.tar.gz">TAR.GZ</a></td>
+        <td>Host</td>
+        <td align=center>&mdash;</td>
+        <td align=center><a title="" href="">XLSX</a></td>
+        <td>Python API<br>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>Models downloaded and converted to .json by script: <a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/docker/TVM/convert_models_to_tvm.sh">convert_models_to_tvm.sh</a></li></ul></td>
+     </tr>
+     <tr>
+        <td><b>TVM</b></td>
+        <td>0.14.dev264</td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.tar.gz">TAR.GZ</a></td>
+        <td>Docker</td>
+        <td align=center>&mdash;</td>
+        <td align=center><a title="" href="">XLSX</a></td>
+        <td>Python API<br>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>Models downloaded and converted to .json by script: <a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/docker/TVM/convert_models_to_tvm.sh">convert_models_to_tvm.sh</a></li></ul></td>
+     </tr>
+     <tr>
         <td><b>Intel® Distribution<br>of OpenVINO™ Toolkit</b></td>
         <td>2023.0</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino-2023.0.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino-2023.0.tar.gz">TAR.GZ</a></td>
