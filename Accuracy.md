@@ -12,6 +12,22 @@ Accuracy
         <th>Comments</th>
      </tr>
      <tr>
+        <td><b>TVM</b></td>
+        <td>0.14</td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.tar.gz">TAR.GZ</a></td>
+        <td align=center>&mdash;</td>
+        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/TVM-0.14-public_models-2024-02-19.xlsx">XLSX</a></td>
+        <td> opt_level=2 </td>
+     </tr>
+     <tr>
+        <td><b>TVM</b></td>
+        <td>0.14.dev264</td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.dev264.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.dev264.tar.gz">TAR.GZ</a></td>
+        <td align=center>&mdash;</td>
+        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/TVM-0.14-public_models-2023-12-20.xlsx">XLSX</a></td>
+        <td> opt_level=0 </td>
+     </tr>
+     <tr>
         <td><b>Intel® Distribution of OpenVINO™ Toolkit</b></td>
         <td>2022.3</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2022.3.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/2022.3.tar.gz">TAR.GZ</a></td>
