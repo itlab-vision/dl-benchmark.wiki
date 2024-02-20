@@ -16,7 +16,7 @@ Accuracy
         <td>0.14</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.tar.gz">TAR.GZ</a></td>
         <td align=center>&mdash;</td>
-        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/TVM-0.14-public_models-2024-02-19.xlsx">XLSX</a></td>
+        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/[TVM-0.14-ol2-public_models-2024-02-19.xlsx](https://github.com/itlab-vision/dl-benchmark/pull/501/files#diff-49982f6560edc7e72286c4084b22584416541c84986e2cd42782bd5a3809f795)">XLSX</a></td>
         <td> opt_level=2 </td>
      </tr>
      <tr>
@@ -24,7 +24,7 @@ Accuracy
         <td>0.14.dev264</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.dev264.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.dev264.tar.gz">TAR.GZ</a></td>
         <td align=center>&mdash;</td>
-        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/TVM-0.14-public_models-2023-12-20.xlsx">XLSX</a></td>
+        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/TVM-0.14-ol0-public_models-2023-12-20.xlsx">XLSX</a></td>
         <td> opt_level=0 </td>
      </tr>
      <tr>
