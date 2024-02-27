@@ -12,7 +12,7 @@ Accuracy
         <th>Comments</th>
      </tr>
      <tr>
-        <td><b>TVM</b></td>
+        <td><b>Apache TVM</b></td>
         <td>0.14</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.tar.gz">TAR.GZ</a></td>
         <td align=center>&mdash;</td>
@@ -20,7 +20,7 @@ Accuracy
         <td> opt_level=2 </td>
      </tr>
      <tr>
-        <td><b>TVM</b></td>
+        <td><b>Apache TVM</b></td>
         <td>0.14.dev264</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.dev264.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.dev264.tar.gz">TAR.GZ</a></td>
         <td align=center>&mdash;</td>
