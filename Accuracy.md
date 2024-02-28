@@ -18,7 +18,7 @@ Accuracy
         <td>RISC-V</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino_riscv.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino_riscv.tar.gz">TAR.GZ</a></td>
         <td align=center>&mdash;</td>
-        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/2397d196fa5f895845877afe88531d2511f19704/results/accuracy/OpenVINO-2023.3-riscv-1000images-public_models-28-02-2024.xlsx">XLSX</a></td>
+        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/OpenVINO-2023.3-riscv-1000images-3_public_models_for_paper-28-02-2024.xlsx">XLSX</a></td>
         <td><ul><li>Guide to build the OpenVINO toolkit is available <a title="" href="https://github.com/itlab-vision/dl-benchmark/tree/master/src/build_scripts/openvino/riscv64">here</a></li><li>Accuracy calculated on the first 1000 images of the ImageNet validation dataset</li></ul> </td>
      </tr>
      <tr>
