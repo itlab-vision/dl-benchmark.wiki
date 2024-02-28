@@ -12,6 +12,14 @@ Accuracy
         <th>Comments</th>
      </tr>
      <tr>
+        <td><b>OpenVINO™</b></td>
+        <td>2023.3.0</td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino_riscv.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino_riscv.tar.gz">TAR.GZ</a></td>
+        <td align=center>&mdash;</td>
+        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/2397d196fa5f895845877afe88531d2511f19704/results/accuracy/OpenVINO-2023.3-riscv-1000images-public_models-28-02-2024.xlsx">XLSX</a></td>
+        <td> Parameters:<br><ul><li>Accuracy checking performed on the first 1000 images of validation dataset</li></ul> </td>
+     </tr>
+     <tr>
         <td><b>Apache TVM</b></td>
         <td>0.14</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.tar.gz">TAR.GZ</a></td>
