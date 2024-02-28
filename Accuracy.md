@@ -19,7 +19,7 @@ Accuracy
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino_riscv.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino_riscv.tar.gz">TAR.GZ</a></td>
         <td align=center>&mdash;</td>
         <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/2397d196fa5f895845877afe88531d2511f19704/results/accuracy/OpenVINO-2023.3-riscv-1000images-public_models-28-02-2024.xlsx">XLSX</a></td>
-        <td> Parameters:<br><ul><li>Accuracy calculated on the first 1000 images of the ImageNet validation dataset</li></ul> </td>
+        <td><ul><li>Guide to build the OpenVINO toolkit is available <a title="" href="https://github.com/itlab-vision/dl-benchmark/tree/master/src/build_scripts/openvino/riscv64">here</a></li><li>Accuracy calculated on the first 1000 images of the ImageNet validation dataset</li></ul> </td>
      </tr>
      <tr>
         <td><b>Apache TVM</b></td>
@@ -28,7 +28,7 @@ Accuracy
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.tar.gz">TAR.GZ</a></td>
         <td align=center>&mdash;</td>
         <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/TVM-0.14-ol2-public_models-2024-02-19.xlsx">XLSX</a></td>
-        <td> Parameters:<br><ul><li>opt_level=2</li><li>Models downloaded and converted to .json by script: <a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/docker/TVM/convert_models_to_tvm.sh">convert_models_to_tvm.sh</a></li></ul> </td>
+        <td> Parameters:<br><ul><li>Models downloaded and converted to .json by script: <a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/docker/TVM/convert_models_to_tvm.sh">convert_models_to_tvm.sh</a></li><li>opt_level=2</li></ul> </td>
      </tr>
      <tr>
         <td><b>Apache TVM</b></td>
@@ -37,7 +37,7 @@ Accuracy
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.dev264.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.dev264.tar.gz">TAR.GZ</a></td>
         <td align=center>&mdash;</td>
         <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/TVM-0.14-ol0-public_models-2023-12-20.xlsx">XLSX</a></td>
-        <td> Parameters:<br><ul><li>opt_level=0</li><li>Models downloaded and converted to .json by script: <a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/docker/TVM/convert_models_to_tvm.sh">convert_models_to_tvm.sh</a></li></ul> </td>
+        <td> Parameters:<br><ul><li>Models downloaded and converted to .json by script: <a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/docker/TVM/convert_models_to_tvm.sh">convert_models_to_tvm.sh</a></li><li>opt_level=0</li></ul> </td>
      </tr>
      <tr>
         <td><b>Intel® Distribution of OpenVINO™ Toolkit</b></td>
