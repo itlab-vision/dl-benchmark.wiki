@@ -18,7 +18,7 @@ Performance
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.tar.gz">TAR.GZ</a></td>
         <td>Host</td>
         <td align=center>&mdash;</td>
-        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/TVM-0.14.dev264-docker-19.02.2024.xlsx">XLSX</a></td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/TVM-0.14.dev264-host-19.02.2024.xlsx">XLSX</a></td>
         <td>Python API<br>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>Models downloaded and converted to .json by script: <a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/docker/TVM/convert_models_to_tvm.sh">convert_models_to_tvm.sh</a></li></ul></td>
      </tr>
      <tr>
@@ -27,7 +27,7 @@ Performance
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/tvm-0.14.tar.gz">TAR.GZ</a></td>
         <td>Docker</td>
         <td align=center>&mdash;</td>
-        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/TVM-0.14.dev264-host-19.02.2024.xlsx">XLSX</a></td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/TVM-0.14.dev264-docker-19.02.2024.xlsx">XLSX</a></td>
         <td>Python API<br>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>Models downloaded and converted to .json by script: <a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/docker/TVM/convert_models_to_tvm.sh">convert_models_to_tvm.sh</a></li></ul></td>
      </tr>
      <tr>
