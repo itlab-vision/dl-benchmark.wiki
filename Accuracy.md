@@ -13,6 +13,15 @@ Accuracy
         <th>Comments</th>
      </tr>
      <tr>
+        <td><b>TFLite</b></td>
+        <td>2.14</td>
+        <td>RISC-V</td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino_riscv.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino_riscv.tar.gz">TAR.GZ</a></td>
+        <td align=center>&mdash;</td>
+        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/TFLite-2.14-riscv-1000images-public_models-05-04-2024.xlsx">XLSX</a></td>
+        <td> Parameters:<br><ul><li>Models downloaded and converted to .json by script <a title="" href="https://github.com/itlab-vision/dl-benchmark/commit/2f95fde8bff977b1687432bd8e0334243d94f263">convert_models_to_tflite.sh</a></li><li>Accuracy calculated on the first 1000 images of the ImageNet validation dataset</li></ul> </td>
+     </tr>
+     <tr>
         <td><b>Apache TVM</b></td>
         <td>0.15</td>
         <td>RISC-V</td>
