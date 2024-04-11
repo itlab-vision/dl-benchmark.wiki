@@ -27,7 +27,7 @@ Accuracy
         <td>RISC-V</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino_riscv.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino_riscv.tar.gz">TAR.GZ</a></td>
         <td align=center>&mdash;</td>
-        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/pull/516/files#diff-99fab973d7ed48e37029946ab775749e25a5ffdf14aac7459e04d5d14a12eba4">XLSX</a></td>
+        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/TVM-0.15-ol2-riscv-1000images-public_models-2024-03-19.xlsx">XLSX</a></td>
         <td> Parameters:<br><ul><li>Models downloaded and converted to .json by script <a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/docker/TVM/convert_models_to_tvm.sh">convert_models_to_tvm.sh</a> and compiled to .tar by script <a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/docker/TVM/compile_tvm_models.sh">compile_tvm_models.sh</a></li><li>opt_level=2</li><li>Accuracy calculated on the first 1000 images of the ImageNet validation dataset</li></ul> </td>
      </tr>
      <tr>
