@@ -13,7 +13,17 @@ Performance
         <th>XLSX</th>
         <th>Comments</th>
      </tr>
-<tr>
+     <tr>
+        <td><b>TFLite</b></td>
+        <td>2.14.0</td>
+        <td>RISC-V</td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino_riscv.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino_riscv.tar.gz">TAR.GZ</a></td>
+        <td>Host</td>
+        <td align=center>&mdash;</td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/TFLite-2.14-riscv-public_models-07.04.2024.xlsx">XLSX</a></td>
+        <td>Python API<br>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>Models downloaded and converted to .json by script <a title="" href="https://github.com/itlab-vision/dl-benchmark/pull/519/files#diff-7d969f1e39605e77e903e60d2d9cf277b2e9472e4d3351bcf5f510dfcd310840">convert_models_to_tflite.sh</a> </li></ul></td>
+     </tr>
+     <tr>
         <td><b>Apache TVM</b></td>
         <td>0.15</td>
         <td>RISC-V</td>
