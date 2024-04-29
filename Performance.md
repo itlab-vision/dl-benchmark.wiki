@@ -14,6 +14,16 @@ Performance
         <th>Comments</th>
      </tr>
      <tr>
+        <td><b>Intel® Distribution<br>of OpenVINO™ Toolkit</b></td>
+        <td>2023.3</td>
+        <td>x86</td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino-2023.3.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino-2023.3.tar.gz">TAR.GZ</a></td>
+        <td>Host</td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/OpenVINO-2023.3-host-24.04.2024.html">LINK</a></td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/OpenVINO-2023.3-host-24.04.2024.xlsx">XLSX</a></td>
+        <td>Python API<br>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>Default number of threads in the latency mode</li><li>Optimal number of streams in the throughput mode, number of streams equals number of requests</li></ul></td>
+     </tr>
+     <tr>
         <td><b>TFLite</b></td>
         <td>2.14.0</td>
         <td>RISC-V</td>
