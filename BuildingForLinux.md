@@ -197,6 +197,12 @@ Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark
 RKNN requires to be built from sources along with dedicated benchmark tool.
 Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark/blob/master/src/cpp_dl_benchmark/rknn_launcher/README.md#build-rknn-benchmark) to build binaries.
 
+## ncnn pre-requisites
+
+### Python API
+
+[TBD]
+
 ## Apache TVM pre-requisites
 
 ### Python API
