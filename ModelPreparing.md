@@ -144,5 +144,10 @@ We used Caffe, TensorFlow, PyTorch and ONNX models from the OpenVINO™ Toolkit 
 
 RKNN launcher supports models in .rknn formats. To obtain models in this format [RKNN Toolkit 2](https://github.com/rockchip-linux/rknn-toolkit2) must be used. It supports conversions from various frameworks (e.g. ONNX, TensorFlow Lite, PyTorch).
 
+### ncnn
+
+[TBD]
+
+
 <!-- LINKS -->
 [tf-hub]: https://tfhub.dev
