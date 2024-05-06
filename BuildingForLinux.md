@@ -16,6 +16,7 @@ DLI supports several inference frameworks:
 - [PyTorch][pytorch] (C++ and Python APIs).
 - [Apache TVM][tvm] (Python API).
 - [RKNN][rknn] (C++ API).
+- [ncnn][ncnn] (Python API).
 
 
 ## Common pre-requisites
@@ -230,4 +231,5 @@ pip install apache-tvm
 [pytorch]: https://pytorch.org
 [tvm]: https://tvm.apache.org
 [rknn]: https://github.com/rockchip-linux/rknn-toolkit2
+[ncnn]: https://github.com/Tencent/ncnn
 [tensorflow-onnx]: https://github.com/onnx/tensorflow-onnx
