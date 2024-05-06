@@ -60,6 +60,7 @@ Checked models for supported frameworks:
 - [Checked models][opencv-dnn-models] inferring by OpenCV DNN
 - [Checked models][pytorch-models] inferring by PyTorch
 - [Checked models][tvm-models] inferring by Apache TVM
+- [Checked models][ncnn-models] inferring by ncnn
 
 Parameters:
 
@@ -94,3 +95,4 @@ Results:
 [onnxruntime-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_onnxruntime.md
 [pytorch-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_pytorch.md
 [tvm-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tvm.md
+[ncnn-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/ncnn_models_checklist.md
