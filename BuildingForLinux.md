@@ -201,7 +201,11 @@ Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark
 
 ### Python API
 
-[TBD]
+To infer deep learning models using ncnn, please, install the following packages:
+
+```bash
+pip install ncnn
+```
 
 ## Apache TVM pre-requisites
 

@@ -146,7 +146,11 @@ RKNN launcher supports models in .rknn formats. To obtain models in this format 
 
 ### ncnn
 
-[TBD]
+To infer ncnn-models it is required to install the `ncnn` Python package.
+
+```bash
+pip install ncnn
+```
 
 
 <!-- LINKS -->
