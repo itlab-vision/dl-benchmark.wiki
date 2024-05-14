@@ -13,6 +13,15 @@ Accuracy
         <th>Comments</th>
      </tr>
      <tr>
+        <td><b>Intel® Distribution of OpenVINO™ Toolkit</b></td>
+        <td>2023.3</td>
+        <td>x86</td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino-2023.3.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino-2023.3.tar.gz">TAR.GZ</a></td>
+        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/OpenVINO-2023.3-public_models-14-05-2024.html">HTML</a></td>
+        <td><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/accuracy/OpenVINO-2023.3-public_models-14-05-2024.xlsx">XLSX</a></td>
+        <td align=center>&mdash;</td>
+     </tr>
+     <tr>
         <td><b>TFLite</b></td>
         <td>2.14</td>
         <td>RISC-V</td>
