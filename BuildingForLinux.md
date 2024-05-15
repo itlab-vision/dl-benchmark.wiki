@@ -194,9 +194,13 @@ Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark
 
 ## DGL pre-requisites
 
+### Python API
+
 [TBD]
 
 ## Spektral pre-requisites
+
+### Python API
 
 [TBD]
 
