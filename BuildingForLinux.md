@@ -15,6 +15,8 @@ DLI supports several inference frameworks:
 - [OpenCV DNN][opencv-dnn] (C++ and Python APIs).
 - [PyTorch][pytorch] (C++ and Python APIs).
 - [Apache TVM][tvm] (Python API).
+- [Deep Graph Library][dgl-pytorch] (PyTorch-based).
+- [Spektral][spektral] (Python API).
 - [RKNN][rknn] (C++ API).
 - [ncnn][ncnn] (Python API).
 
@@ -190,6 +192,14 @@ pip install torch torchvision torchaudio
 PyTorch CPP requires to be built from sources along with dedicated benchmark tool.
 Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark/blob/master/src/cpp_dl_benchmark/pytorch_launcher/README.md#build-pytorch-benchmark) to build binaries.
 
+## DGL pre-requisites
+
+[TBD]
+
+## Spektral pre-requisites
+
+[TBD]
+
 ## RKNN pre-requisites
 
 ### C++ API
@@ -240,6 +250,8 @@ pip install apache-tvm
 [opencv-dnn]: https://docs.opencv.org/4.7.0/d2/d58/tutorial_table_of_content_dnn.html
 [pytorch]: https://pytorch.org
 [tvm]: https://tvm.apache.org
+[dgl-pytorch]: https://www.dgl.ai
+[spektral]: https://graphneural.network
 [rknn]: https://github.com/rockchip-linux/rknn-toolkit2
 [ncnn]: https://github.com/Tencent/ncnn
 [tensorflow-onnx]: https://github.com/onnx/tensorflow-onnx
