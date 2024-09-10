@@ -196,7 +196,13 @@ Please refer to [build instruction](https://github.com/itlab-vision/dl-benchmark
 
 ### Python API
 
-[TBD]
+To infer deep learning models using PyTorch, please, install the following packages:
+
+```
+pip install  dgl -f https://data.dgl.ai/wheels/torch-2.1/repo.html
+```
+
+**Note:** if you have installed dgl-cuXX package, please uninstall it first.
 
 ## Spektral pre-requisites
 
