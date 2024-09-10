@@ -142,7 +142,13 @@ We used Caffe, TensorFlow, PyTorch and ONNX models from the OpenVINO™ Toolkit 
 
 ### DGL
 
-[TBD]
+To infer DGL-models it is required to install the
+[PyTorch](https://github.com/itlab-vision/dl-benchmark/wiki/BuildingForLinux#pytorch-pre-requisites)
+and [DGL](https://github.com/itlab-vision/dl-benchmark/wiki/BuildingForLinux#dgl-pre-requisites) Python packages.
+From the model files, you have to download a file in the PyTorch format (`.pt`, `.pth`)
+and a `.py` file with a description of the architecture.
+[This repository](https://github.com/itlab-vision/itlab-vision-dl-benchmark-models/tree/main/dgl/models/classification/GCN)
+provides an example of the described files.
 
 ### Spektral
 
