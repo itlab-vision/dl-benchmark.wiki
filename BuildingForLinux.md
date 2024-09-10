@@ -208,7 +208,12 @@ pip install  dgl -f https://data.dgl.ai/wheels/torch-2.1/repo.html
 
 ### Python API
 
-[TBD]
+If you would like to infer deep models using [Spektral][spektral], please, install the package `spektral`
+using pip.
+
+```
+pip install spektral
+``` 
 
 ## RKNN pre-requisites
 
@@ -265,3 +270,4 @@ pip install apache-tvm
 [rknn]: https://github.com/rockchip-linux/rknn-toolkit2
 [ncnn]: https://github.com/Tencent/ncnn
 [tensorflow-onnx]: https://github.com/onnx/tensorflow-onnx
+[spektral]: https://graphneural.network
