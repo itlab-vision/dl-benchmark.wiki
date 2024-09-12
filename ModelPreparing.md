@@ -154,7 +154,7 @@ provides an example of the described files.
 
 Spektral uses keras save/load system implemented in newer versions of Tensorflow using special `.keras`
 file format. Additionaly, the `.py` file of the class implementation of graph neural network is required.
-Examples can be found in [here](https://github.com/ArchiMikael/SpektralModels).
+Examples can be found in [here]( https://github.com/itlab-vision/itlab-vision-dl-benchmark-models/tree/main/spektral).
 
 ### RKNN
 
