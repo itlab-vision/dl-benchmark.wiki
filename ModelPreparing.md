@@ -168,6 +168,10 @@ To infer ncnn-models it is required to install the `ncnn` Python package.
 pip install ncnn
 ```
 
+### PaddlePaddle
+
+[TBD]
+
 
 <!-- LINKS -->
 [tf-hub]: https://tfhub.dev
