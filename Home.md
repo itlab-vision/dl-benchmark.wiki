@@ -61,6 +61,7 @@ Checked models for supported frameworks:
 - [Checked models][pytorch-models] inferring by PyTorch
 - [Checked models][tvm-models] inferring by Apache TVM
 - [Checked models][ncnn-models] inferring by ncnn
+- Checked models inferring by PaddlePaddle
 
 Parameters:
 
