@@ -19,6 +19,7 @@ DLI supports several inference frameworks:
 - [Spektral][spektral] (Python API).
 - [RKNN][rknn] (C++ API).
 - [ncnn][ncnn] (Python API).
+- PaddlePaddle (Python API).
 
 
 ## Common pre-requisites
@@ -248,6 +249,12 @@ pip install apache-tvm
    these models to the TVM format, please, install the corresponding framework.
 1. If you would like to infer TensorFlow models, please, convert these models to the ONNX format using
    [tf2onnx][tensorflow-onnx] according to the recommendations of Apache TVM developers.
+
+## PaddlePaddle pre-requisites
+
+### Python API
+
+[TBD]
 
 
 <!-- LINKS -->
