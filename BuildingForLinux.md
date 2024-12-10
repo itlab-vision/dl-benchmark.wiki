@@ -19,7 +19,7 @@ DLI supports several inference frameworks:
 - [Spektral][spektral] (Python API).
 - [RKNN][rknn] (C++ API).
 - [ncnn][ncnn] (Python API).
-- PaddlePaddle (Python API).
+- [PaddlePaddle][paddlepaddle] (Python API).
 
 
 ## Common pre-requisites
@@ -296,3 +296,4 @@ python -m pip install paddlepaddle-gpu -i https://pypi.tuna.tsinghua.edu.cn/simp
 [ncnn]: https://github.com/Tencent/ncnn
 [tensorflow-onnx]: https://github.com/onnx/tensorflow-onnx
 [spektral]: https://graphneural.network
+[paddlepaddle]: https://www.paddlepaddle.org.cn/en
