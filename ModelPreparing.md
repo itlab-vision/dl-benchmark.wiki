@@ -170,8 +170,14 @@ pip install ncnn
 
 ### PaddlePaddle
 
-[TBD]
+You can download the models directly from the PaddleClas repository. The list
+of models is avilable [here](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.5.2/docs/en/models/index.rst).
+The command line to download model is as follow.
 
+```bash
+cd deploy/models
+wget https://paddle-imagenet-models-name.bj.bcebos.com/dygraph/inference/PPLCNet_x1_0_infer.tar && tar -xf PPLCNet_x1_0_infer.tar
+```
 
 <!-- LINKS -->
 [tf-hub]: https://tfhub.dev
