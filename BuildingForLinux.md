@@ -256,7 +256,7 @@ pip install apache-tvm
 
 To infer deep learning models using PaddlePaddle, please, install the following packages.
 
-Command to install CPU version is:
+Command to install CPU version:
 ```bash
 python -m pip install paddlepaddle -i https://mirror.baidu.com/pypi/simple
 ```
@@ -265,7 +265,7 @@ or
 python -m pip install paddlepaddle -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
 
-If you only want to install GPU version, please refer to command below
+If you only want to install GPU version, please refer the command below.
 ```bash
 python -m pip install paddlepaddle-gpu -i https://mirror.baidu.com/pypi/simple
 ```
