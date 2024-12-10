@@ -170,7 +170,7 @@ pip install ncnn
 
 ### PaddlePaddle
 
-You can download the models directly from the PaddleClas repository. The list
+You can download models directly from the PaddleClas repository. The list
 of models is available [here](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.5.2/docs/en/models/index.rst).
 To download and unpack model, please, use the following commands.
 
