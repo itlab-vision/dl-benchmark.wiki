@@ -33,7 +33,8 @@ follow instructions.
    to describe tests to be performed, you can find the template in the
    `src/config/benchmark_configuration_file_template.xml` file.
    Fill the configuration file and save it to the `configs/bench_config.xml` file
-   on the FTP-server. Please, use the developed GUI application (`src/config_maker`).
+   on the FTP-server. Here we demonstrate an example of configuration file for some
+   version of benchmark, current version of template may contain different tags.
 
    ```xml
    <Tests>
