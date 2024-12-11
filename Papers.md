@@ -30,6 +30,15 @@ Papers and conference papers
    [https://num-meth.ru/index.php/journal/article/view/1332/1264][nummeth2023].
    (In Russian)
 
+1. Mukhin I., Rodimkov Y., Vasiliev E., Volokitin V., Sidorova A., Kozinov E.,
+   Meyerov I., Kustikova V. Benchmarking Deep Learning Inference on RISC-V CPUs //
+   Springer Lecture Notes in Computer Science. – 2024. – Accepted.
+
+1. Sidorova A., Mukhin I., Kustikova V. Optimizing Deep Learning Inference
+   on RISC-V CPUs within the OpenVINO Toolkit // Springer Communications in
+   Computer and Information Science (CCIS). – 2024. – Accepted.
+
+
 Habr papers
 -----------------
 1. [Deep Learning Inference Benchmark - измеряем скорость работы моделей глубокого обучения](RSDHabr) (In Russian).
