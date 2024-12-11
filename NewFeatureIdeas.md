@@ -3,20 +3,8 @@ Ideas
 
 New features:
 
-1. Extend the set of inference frameworks and models in regular benchmarks. Support for inference using ...
-1. Develop or check docker containers for [Intel® Optimization for Caffe][Intel-Caffe], [Intel® Optimization for TensorFlow][Intel-TensorFlow], [MXNet][MXNet], [TensorFlow lite][TensorFlow-lite] and [ONNX Runtime][ONNXRuntime].
-1. Provide collecting the performance metrics and the accuracy metrics for the following frameworks: [Intel® Optimization for Caffe][Intel-Caffe], [Intel® Optimization for TensorFlow][Intel-TensorFlow], [MXNet][MXNet], [TensorFlow lite][TensorFlow-lite] and [ONNXRuntime][ONNXRuntime].
-1. Develop demos for different frameworks to demonstrate the main scenario of the benchmarking system DLI.
-1. Develop and/or integrate utilities for converting models from one storage format to another one. Providing the ability to convert models between framework formats supported by the benchmarking system DLI, or to the ONNX format.
-1. Extend the set of hardware platforms for regular performance measurements (RaspberryPi 4 8GB) (if we will have access to hardware).
-
-
-<!-- LINKS -->
-[OpenCV]: https://opencv.org
-[MXNet]: https://mxnet.apache.org
-[PyTorch]: https://pytorch.org
-[ONNXRuntime]: https://onnxruntime.ai
-[TensorFlow-lite]: https://www.tensorflow.org/lite
-[Intel-Caffe]: https://github.com/intel/caffe
-[Intel-TensorFlow]: https://www.intel.com/content/www/us/en/developer/articles/guide/optimization-for-tensorflow-installation-guide.html
-[manual]: https://github.com/itlab-vision/dl-benchmark/wiki/Manual
+1. Extend the set of inference frameworks and models in regular benchmarks.
+1. Provide using of tensor compilers to speed up inference.
+1. Study of methods for predicting inference performance (using machine learning).
+1. Extend the set of hardware platforms for regular performance measurements
+   (RISC-V, RaspberryPi 4 8GB) (if we will have access to hardware).
