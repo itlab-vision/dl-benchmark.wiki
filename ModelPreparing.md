@@ -42,8 +42,8 @@ To prepare models and data for benchmarking, please, follow instructions.
 ### Intel® Optimization for Caffe
 
 In the initial versions we used models as part of the 
-[OpenVINO™ Toolkit](https://docs.openvino.ai/2023.0/index.html)
-- Open Model Zoo repository.
+[OpenVINO™ Toolkit](https://docs.openvino.ai/2023.0/index.html) - Open Model
+Zoo repository.
 
 ### Intel® Optimizations for TensorFlow
 
