@@ -8,8 +8,7 @@ and `requirements_frameworks.txt` placed in the root directory of the repository
 
 If you integrate new inference framework it's required to add the framework Python package
 to the `requirements_frameworks.txt` file and pytest to the directory
-[/tests/smoke_test](https://github.com/itlab-vision/dl-benchmark/tree/master/tests/smoke_test)
-similar to other frameworks.
+[/tests/smoke_test][smoke-dir] similar to other frameworks.
 
 
 <!-- LINKS -->
