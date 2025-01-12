@@ -1,4 +1,4 @@
-MXNet: examples of inference command lines
+MXNet
 -----------------
 
 Sync mode:
@@ -21,7 +21,7 @@ python inference_mxnet_async_mode.py --model_name mobilenetv2_1.0 --input ./data
                                      --task classification --output_names output
 ```
 
-TensorFlow: examples of inference command lines
+TensorFlow
 -----------------
 
 Infer models stored in the savedmodel-format:
@@ -72,7 +72,7 @@ python inference_tensorflow.py --model ./public/efficientnet-b0/efficientnet-b0/
                                --mean 0.485 0.456 0.406 --input_scale 0.229 0.224 0.225
 ```
 
-TensorFlow Lite: examples of inference command lines
+TensorFlow Lite
 -----------------
 
 ```bash
@@ -96,7 +96,7 @@ python inference_tensorflowlite.py --model ./public/mobilenet-v1-1.0-224-tf/mobi
                                    --mean [123.675,116.28,103.53] --input_scale [58.395,57.12,57.375]
 ```
 
-PyTorch: examples of inference command lines
+PyTorch
 -----------------
 
 Infer models stored in the pth-format:
@@ -109,7 +109,7 @@ python inference_pytorch.py --model_name resnet50 --weights ./public/resnet-50-p
                             --input_scale [58.395,57.12,57.375]
 ```
 
-RKNN: examples of inference command lines
+RKNN
 -----------------
 
 Infer models stored in the rknn-format:
@@ -120,10 +120,10 @@ python inference_rknn.py -bch rknn_benchmark -m ghostfacenet_arcface.rknn \
                          --shape [1,112,112,3] --layout [NHWC] --dtype [U8]
 ```
 
-Apache TVM: examples of inference command lines
+Apache TVM
 -----------------
 
-Infer model stored in the PyTorch-format:
+Infer model stored in the PyTorch format:
 
 ```bash
 python inference_tvm_pytorch.py --model_name resnet50 --weights ./public/resnet-50-pytorch/resnet50-19c8e357.pth \
@@ -133,7 +133,7 @@ python inference_tvm_pytorch.py --model_name resnet50 --weights ./public/resnet-
                                 --opt_level 0 --layout NCHW
 ```
 
-Infer model stored in the Caffe-format:
+Infer model stored in the Caffe format:
 
 ```bash
 python inference_tvm_caffe.py --task classification -is 1 3 224 224 -m ./public/googlenet-v1/googlenet-v1.prototxt \
@@ -141,7 +141,7 @@ python inference_tvm_caffe.py --task classification -is 1 3 224 224 -m ./public/
                               -b 4 -l labels/image_net_synset.txt --layout NCHW --not_softmax --channel_swap 2 1 0
 ```
 
-Infer model stored in the ONNX-format:
+Infer model stored in the ONNX format:
 
 ```bash
 # Please, set correct paths converting from TF to ONNX format
@@ -153,7 +153,7 @@ python inference_tvm_onnx.py --model ./public/densenet-121-tf/densenet-121-tf.on
                              -ni 1 --output_names output
 ```
 
-Infer models converted to the TVM-format:
+Infer models converted to the TVM format:
 
 ```bash
 # Please, set correct paths converting from ONNX to TVM format
