@@ -14,7 +14,7 @@ New features:
 1. Intel Extension for PyTorch (for iGPU) support.
 1. Enabling collection of layer-by-layer performance statistics for models.
    − Study the internal capabilities of frameworks (OpenVINO – Benchmark Tool,
-     TVM – [Performance Application Programming Interface (PAPI)][https://tvm.apache.org/docs/how_to/profile/papi.html],
+     TVM – [Performance Application Programming Interface (PAPI)](https://tvm.apache.org/docs/how_to/profile/papi.html),
      PyTorch, ONNX Runtime, TensorFlow, TensorFlow Lite).
    − Provide support for the main frameworks whose output is supported in the benchmarking system.
 1. Implement Python wrappers for the C++ version of the benchmark (for example, using pybind11).
