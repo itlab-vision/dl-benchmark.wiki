@@ -61,7 +61,7 @@ Checked models for supported frameworks:
 - [Checked models][pytorch-models] inferring by PyTorch
 - [Checked models][tvm-models] inferring by Apache TVM
 - [Checked models][ncnn-models] inferring by ncnn
-- Checked models inferring by PaddlePaddle
+- [Checked models][paddle-models] inferring by PaddlePaddle
 
 Parameters:
 
@@ -97,3 +97,4 @@ Results:
 [pytorch-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_pytorch.md
 [tvm-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tvm.md
 [ncnn-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/ncnn_models_checklist.md
+[paddle-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/paddlepaddle_models_checklist.md
