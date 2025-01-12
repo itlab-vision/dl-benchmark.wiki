@@ -7,12 +7,12 @@ for the benchmark and the accuracy checker. All requirements are represented in 
 and `requirements_frameworks.txt` placed in the root directory of the repository.
 
 If you integrate new inference framework it's required to add the framework Python package
-to the `requirements_frameworks.txt` file and the parameters of the new test into the
-[test/smoke_test/smoke_config.xml][smoke-config] similiar to other frameworks (the set of the test
-parameters depends on your implementation).
+to the `requirements_frameworks.txt` file and pytest to the directory
+[/tests/smoke_test](https://github.com/itlab-vision/dl-benchmark/tree/master/tests/smoke_test)
+similar to other frameworks.
 
 
 <!-- LINKS -->
 [smoke-workflow]: https://github.com/itlab-vision/dl-benchmark/blob/master/.github/workflows/smoke_test.yml
-[smoke-config]: https://github.com/itlab-vision/dl-benchmark/blob/master/test/smoke_test/smoke_config.xml
+[smoke-dir]: https://github.com/itlab-vision/dl-benchmark/tree/master/tests/smoke_test
 
