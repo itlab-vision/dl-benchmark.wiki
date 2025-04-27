@@ -3,8 +3,8 @@ Papers and conference papers
 
 1. Kustikova V., Vasilyev E., Khvatov A., Kumbrasiev P., Rybkin R.,
    Kogteva N. DLI: Deep Learning Inference Benchmark //
-   Communications in Computer and Information Science.
-   V.1129. 2019. P. 542-553.
+   Communications in Computer and Information
+   Science. - 2019. - V. 1129. - P. 542-553.
 
 1. Sidorova A.K.,  Alibekov M.R., Makarov A.A., Vasiliev E.P., 
    Kustikova V.D. Automation of collecting performance indicators 
@@ -30,13 +30,14 @@ Papers and conference papers
    [https://num-meth.ru/index.php/journal/article/view/1332/1264][nummeth2023].
    (In Russian)
 
-1. Mukhin I., Rodimkov Y., Vasiliev E., Volokitin V., Sidorova A., Kozinov E.,
-   Meyerov I., Kustikova V. Benchmarking Deep Learning Inference on RISC-V CPUs //
-   Springer Lecture Notes in Computer Science. – 2024. – Accepted.
+1. Mukhin I., Rodimkov Y., Vasiliev E., Volokitin V., Sidorova A.,
+   Kozinov E., Meyerov I., Kustikova V. Benchmarking Deep Learning
+   Inference on RISC-V CPUs // Springer Lecture Notes in Computer
+   Science. – 2025. – Vol. 15406. - P. 331-346.
 
 1. Sidorova A., Mukhin I., Kustikova V. Optimizing Deep Learning Inference
    on RISC-V CPUs within the OpenVINO Toolkit // Springer Communications in
-   Computer and Information Science (CCIS). – 2024. – Accepted.
+   Computer and Information Science (CCIS). – 2024. – Vol. 2363. - P. 74–91.
 
 
 Habr papers
