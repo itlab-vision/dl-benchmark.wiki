@@ -181,5 +181,10 @@ wget https://paddle-imagenet-models-name.bj.bcebos.com/dygraph/inference/<model_
 tar -xf <model_name>.tar
 ```
 
+### ExecuTorch
+
+[TBD]
+
+
 <!-- LINKS -->
 [tf-hub]: https://tfhub.dev
