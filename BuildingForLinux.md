@@ -20,6 +20,7 @@ DLI supports several inference frameworks:
 - [RKNN][rknn] (C++ API).
 - [ncnn][ncnn] (Python API).
 - [PaddlePaddle][paddlepaddle] (Python API).
+- [ExecuTorch][executorch] (C++ API).
 
 
 ## Common pre-requisites
@@ -274,6 +275,12 @@ or
 python -m pip install paddlepaddle-gpu -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
 
+## ExecuTorch pre-requisites
+
+### C++ API
+
+[TBD]
+
 
 <!-- LINKS -->
 [openvino-toolkit]: https://software.intel.com/en-us/openvino-toolkit
@@ -297,3 +304,4 @@ python -m pip install paddlepaddle-gpu -i https://pypi.tuna.tsinghua.edu.cn/simp
 [tensorflow-onnx]: https://github.com/onnx/tensorflow-onnx
 [spektral]: https://graphneural.network
 [paddlepaddle]: https://www.paddlepaddle.org.cn/en
+[executorch]: https://pytorch.org/executorch-overview
