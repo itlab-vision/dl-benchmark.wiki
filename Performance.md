@@ -19,6 +19,7 @@ Performance
         <td>x86</td>
         <td align=center><a title="" href="">ZIP</a><br><a title="" href="">TAR.GZ</a></td>
         <td>Host</td>
+        <td align=center>&mdash;</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/TVM-v0.16.0-host-20.12.2024.xlsx">XLSX</a></td>
         <td>Python API<br>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>Default number of threads</li><li>Models downloaded and converted to .json by script: <a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/docker/TVM/convert_models_to_tvm.sh">convert_models_to_tvm.sh</a></li></ul></td>
      </tr>
@@ -28,6 +29,7 @@ Performance
         <td>x86</td>
         <td align=center><a title="" href="">ZIP</a><br><a title="" href="">TAR.GZ</a></td>
         <td>Host</td>
+        <td align=center>&mdash;</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/OpenVINO_2024.3.0-host-30.10.2024.xlsx">XLSX</a></td>
         <td>Python API<br>Metrics:<br><ul><li>FPS</li></ul>Parameters:<br><ul><li>Default number of threads in the latency mode</li><li>Optimal number of streams in the throughput mode, number of streams equals number of requests</li></ul></td>
      </tr>
