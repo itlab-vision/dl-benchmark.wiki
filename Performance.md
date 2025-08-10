@@ -17,7 +17,7 @@ Performance
         <td><b>Apache TVM</b></td>
         <td>0.16.0</td>
         <td>x86</td>
-        <td align=center><a title="" href="">ZIP</a><br><a title="" href="">TAR.GZ</a></td>
+        <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino-2024.3_and_tvm-0.16.zip">ZIP</a><br><a title="" href="https://github.com/itlab-vision/dl-benchmark/archive/refs/tags/openvino-2024.3_and_tvm-0.16.tar.gz">TAR.GZ</a></td>
         <td>Host</td>
         <td align=center>&mdash;</td>
         <td align=center><a title="" href="https://github.com/itlab-vision/dl-benchmark/blob/master/results/benchmarking/TVM-v0.16.0-host-20.12.2024.xlsx">XLSX</a></td>
