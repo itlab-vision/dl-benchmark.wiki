@@ -62,6 +62,7 @@ Checked models for supported frameworks:
 - [Checked models][tvm-models] inferring by Apache TVM
 - [Checked models][ncnn-models] inferring by ncnn
 - [Checked models][paddle-models] inferring by PaddlePaddle
+- [Checked models][iree-models] inferring by IREE
 
 Parameters:
 
@@ -98,3 +99,4 @@ Results:
 [tvm-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/validation/validation_results_tvm.md
 [ncnn-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/ncnn_models_checklist.md
 [paddle-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/paddlepaddle_models_checklist.md
+[iree-models]: https://github.com/itlab-vision/dl-benchmark/blob/master/results/iree_models_checklist.md
